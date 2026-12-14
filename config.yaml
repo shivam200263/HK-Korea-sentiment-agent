@@ -64,12 +64,12 @@ exchanges:
       - {ticker: 035720.KS, name: Kakao, code: "035720", query: "카카오", aliases: ["kakao", "카카오", "035720"]}
     social:
       - name: naver_finance_board
-        actor_id: "TODO_SET_NAVER_FINANCE_ACTOR_ID"
+        actor_id: "hgservices/naver-stock-discussion-scraper"
         scope: ticker
-        max_items: 200
-        run_input: {stockCode: "{code}", maxItems: 200}
-        naive_tz: Asia/Seoul
-        field_map: {text: title, timestamp: date, likes: agree, reposts: null, views: views, author: author, followers: null}
+        max_items: 500
+        run_input: {stocks: ["{code}"]}
+        naive_tz: UTC
+        field_map: {text: text, timestamp: writtenAt, likes: likes, reposts: null, views: views, author: author, followers: null}
       - name: telegram_public
         actor_id: "TODO_SET_TELEGRAM_ACTOR_ID"
         scope: channel          # scrape channels once, then match posts to tickers by aliases
