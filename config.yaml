@@ -19,11 +19,10 @@ levels:
   window: 20                # rolling high/low window
   crowd_agree_pct: 3.0      # crowd level "agrees" if within this % of computed level
 
-# Apify actor IDs are PLACEHOLDERS until you set them (format "username/actor-name").
-# run_input and field_map depend on each actor's schema: check the actor's Input / Output
-# tab on apify.com and edit here. Placeholders in run_input: {name} {ticker} {code} {query}.
-# field_map: canonical field -> key in the actor's output item (dotted paths allowed).
-# Use null for fields the actor does not provide; they are stored as null.
+# Apify actors. Each source: actor_id, run_input (what the actor needs) and field_map
+# (canonical field -> key in the actor's output item). null = the actor does not provide it,
+# stored as null. Placeholders in run_input: {name} {ticker} {code} {query}.
+# TODO items: set the real public Telegram channel names (the part after t.me/).
 exchanges:
   HK:
     label: Hong Kong (HKEX)
@@ -37,20 +36,20 @@ exchanges:
       - {ticker: 1299.HK, name: AIA Group, code: "01299", query: "友邦", aliases: ["aia", "友邦", "1299", "01299"]}
       - {ticker: 3690.HK, name: Meituan, code: "03690", query: "美團", aliases: ["meituan", "美團", "美团", "3690", "03690"]}
     social:
-      - name: lihkg
-        actor_id: "TODO_SET_LIHKG_ACTOR_ID"
+      - name: eastmoney_guba
+        actor_id: "silentflow/eastmoney-scraper"
         scope: ticker
-        max_items: 200
-        run_input: {searchTerms: ["{query}"], maxItems: 200}
-        naive_tz: Asia/Hong_Kong
-        field_map: {text: text, timestamp: createdAt, likes: likeCount, reposts: null, views: null, author: author, followers: null}
-      - name: aastocks_forum
-        actor_id: "TODO_SET_AASTOCKS_ACTOR_ID"
-        scope: ticker
-        max_items: 200
-        run_input: {symbol: "{code}", maxItems: 200}
-        naive_tz: Asia/Hong_Kong
-        field_map: {text: content, timestamp: postedAt, likes: likes, reposts: null, views: views, author: author, followers: null}
+        max_items: 300
+        run_input: {stockCodes: ["{code}.HK"], maxItems: 300, postType: "post", publishedAfter: "10 days", maxComments: 0}
+        naive_tz: Asia/Shanghai
+        field_map: {text: content, timestamp: publishedAt, likes: likeCount, reposts: shareCount, views: readCount, author: authorName, followers: null}
+      - name: telegram_public_hk
+        actor_id: "hipersoft/telegram-scraper"
+        scope: channel          # scrape channels once, then match posts to tickers by aliases
+        max_items: 500
+        run_input: {channels: ["TODO_HK_PUBLIC_CHANNEL"], maxItemsPerChannel: 500}
+        naive_tz: UTC
+        field_map: {text: text, timestamp: date, likes: null, reposts: null, views: views, author: channel, followers: null}
   KR:
     label: Korea (KRX)
     timezone: Asia/Seoul
@@ -67,13 +66,13 @@ exchanges:
         actor_id: "hgservices/naver-stock-discussion-scraper"
         scope: ticker
         max_items: 300
-        run_input: {stocks: ["{code}"]}
+        run_input: {stocks: ["{code}"], maxResults: 300}
         naive_tz: UTC
         field_map: {text: text, timestamp: writtenAt, likes: likes, reposts: null, views: views, author: author, followers: null}
-      - name: telegram_public
-        actor_id: "TODO_SET_TELEGRAM_ACTOR_ID"
-        scope: channel          # scrape channels once, then match posts to tickers by aliases
+      - name: telegram_public_kr
+        actor_id: "hipersoft/telegram-scraper"
+        scope: channel
         max_items: 500
-        run_input: {channels: ["TODO_PUBLIC_CHANNEL_NAME"], maxItems: 500}
+        run_input: {channels: ["TODO_KR_PUBLIC_CHANNEL"], maxItemsPerChannel: 500}
         naive_tz: UTC
-        field_map: {text: text, timestamp: date, likes: null, reposts: forwards, views: views, author: channel, followers: subscribers}
+        field_map: {text: text, timestamp: date, likes: null, reposts: null, views: views, author: channel, followers: null}
