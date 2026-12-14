@@ -1,0 +1,301 @@
+ticker,ts_utc,title,text,url,sentiment,direction,position,levels,language
+0700.HK,2026-10-04 07:39:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/0,0.705658492938356,up,none,[],en
+0700.HK,2026-11-21 15:20:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/1,0.5894772892958242,up,none,[],en
+0700.HK,2026-11-06 18:39:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/2,0.41358639981061107,up,none,[],en
+0700.HK,2026-09-22 09:27:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/3,0.41186046352189615,up,none,[],en
+0700.HK,2026-10-28 03:41:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/4,-0.33948965717599106,down,none,[],en
+0700.HK,2026-10-30 11:45:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/5,-0.3856150831173194,down,none,[],en
+0700.HK,2026-10-14 01:50:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/6,0.7686787759489011,up,none,[],en
+0700.HK,2026-09-30 21:46:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/7,-0.07756656559029672,neutral,none,[542.26],en
+0700.HK,2026-11-26 14:07:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/8,0.04507841383378654,neutral,none,[],en
+0700.HK,2026-11-18 23:56:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/9,0.0026614302258502437,neutral,none,[],en
+0700.HK,2026-11-25 20:06:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/10,0.6037125141556005,up,none,[],en
+0700.HK,2026-11-27 00:44:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/11,0.3321461510278178,up,none,[],en
+0700.HK,2026-12-09 17:29:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/12,-0.48469928886931035,down,none,[],en
+0700.HK,2026-11-07 01:13:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/13,-0.0782107395716493,neutral,none,[540.14],en
+0700.HK,2026-09-30 20:35:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/14,-0.5286933723316396,down,none,[556.29],en
+0700.HK,2026-09-15 11:30:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/15,-0.4134045526965368,down,none,[],en
+0700.HK,2026-11-05 14:02:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/16,-0.4752681035928711,down,none,[],en
+0700.HK,2026-12-10 20:47:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/17,-0.504154443137131,down,none,[547.41],en
+0700.HK,2026-09-27 02:17:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/18,0.05939826995145092,neutral,none,[],en
+0700.HK,2026-10-02 08:02:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/19,-0.009950835453292678,neutral,none,[],en
+0700.HK,2026-12-08 21:45:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/20,-0.23219019609772423,down,none,[531.75],en
+0700.HK,2026-11-11 21:22:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/21,0.7828897656016272,up,none,[555.09],en
+0700.HK,2026-10-24 22:31:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/22,-0.11079808499905135,neutral,none,[],en
+0700.HK,2026-11-26 05:03:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/23,-0.7427695797611369,down,none,[],en
+0700.HK,2026-09-13 20:32:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/24,0.6434211313227515,up,none,[],en
+0700.HK,2026-12-08 23:52:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/25,-0.5160161225807888,down,none,[],en
+0700.HK,2026-09-21 09:36:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/26,0.4771741645458487,up,none,[],en
+0700.HK,2026-09-24 16:29:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/27,0.19661488849241365,neutral,none,[515.9],en
+0700.HK,2026-12-09 13:06:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/28,0.5930712510594155,up,none,[],en
+0700.HK,2026-12-05 10:30:00+00:00,[sample] headline about Tencent Holdings,[sample] synthetic article text,https://example.com/sample/0700.HK/29,0.20015495415483664,up,none,[551.76],en
+9988.HK,2026-12-11 06:51:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/30,0.6372953326906698,up,none,[],en
+9988.HK,2026-11-17 01:42:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/31,-0.08056175872818504,neutral,none,[],en
+9988.HK,2026-10-20 08:15:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/32,-0.4876181558763174,down,none,[],en
+9988.HK,2026-10-27 19:32:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/33,0.1858838202764316,neutral,none,[],en
+9988.HK,2026-10-30 05:01:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/34,-0.23913856900409738,down,none,[],en
+9988.HK,2026-12-05 22:58:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/35,-0.5305960946677105,down,none,[],en
+9988.HK,2026-12-06 18:41:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/36,0.44334503770304806,up,none,[118.45],en
+9988.HK,2026-11-02 13:38:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/37,0.7084722078953235,up,none,[],en
+9988.HK,2026-10-16 12:25:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/38,0.9543951792284833,up,none,[],en
+9988.HK,2026-11-16 23:54:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/39,-0.12725052670330753,neutral,none,[117.73],en
+9988.HK,2026-11-13 21:35:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/40,0.3918798836988995,up,none,[112.79],en
+9988.HK,2026-11-20 12:21:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/41,-0.3842728948957054,down,none,[109.7],en
+9988.HK,2026-11-04 01:03:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/42,-0.3712347802117892,down,none,[],en
+9988.HK,2026-10-28 19:59:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/43,-0.6126653407912995,down,none,[],en
+9988.HK,2026-12-07 15:06:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/44,0.20118267420991118,up,none,[],en
+9988.HK,2026-09-29 00:35:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/45,-0.7705364982506971,down,none,[],en
+9988.HK,2026-11-21 11:30:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/46,-0.20164765646031266,down,none,[],en
+9988.HK,2026-10-06 22:34:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/47,-0.4937588899243473,down,none,[122.67],en
+9988.HK,2026-10-19 18:56:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/48,0.4244329613177195,up,none,[],en
+9988.HK,2026-10-06 04:31:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/49,0.10848091180726215,neutral,none,[111.27],en
+9988.HK,2026-11-04 06:59:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/50,0.3050652518985547,up,none,[],en
+9988.HK,2026-11-10 06:37:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/51,-0.5772928072131625,down,none,[],en
+9988.HK,2026-10-13 19:31:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/52,0.2823711292452035,up,none,[],en
+9988.HK,2026-10-16 20:06:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/53,0.3011764194462601,up,none,[],en
+9988.HK,2026-09-21 14:49:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/54,0.8351402103938745,up,none,[],en
+9988.HK,2026-09-25 06:20:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/55,-0.5025531944226888,down,none,[109.0],en
+9988.HK,2026-11-26 08:40:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/56,-0.31642172742605834,down,none,[],en
+9988.HK,2026-11-19 06:49:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/57,0.24686135723012406,up,none,[],en
+9988.HK,2026-10-23 20:25:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/58,0.8123925199498974,up,none,[],en
+9988.HK,2026-10-12 22:20:00+00:00,[sample] headline about Alibaba Group,[sample] synthetic article text,https://example.com/sample/9988.HK/59,-0.3865975584214384,down,none,[108.89],en
+0005.HK,2026-11-26 08:45:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/60,0.04636310261197644,neutral,none,[],en
+0005.HK,2026-11-19 17:27:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/61,0.43678710124318193,up,none,[],en
+0005.HK,2026-11-10 10:06:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/62,-0.284406335041429,down,none,[],en
+0005.HK,2026-10-16 10:44:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/63,-0.4884440681937207,down,none,[205.94],en
+0005.HK,2026-11-16 16:49:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/64,-0.08409602261347622,neutral,none,[],en
+0005.HK,2026-10-17 00:04:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/65,-0.23518150682029734,down,none,[],en
+0005.HK,2026-10-20 07:58:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/66,-0.04810493094638843,neutral,none,[],en
+0005.HK,2026-11-09 09:15:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/67,-0.10641940521283513,neutral,none,[224.18],en
+0005.HK,2026-11-09 20:07:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/68,0.6638864477571096,up,none,[],en
+0005.HK,2026-10-31 20:57:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/69,-0.11286159650981774,neutral,none,[],en
+0005.HK,2026-09-25 02:53:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/70,-0.3358944499887377,down,none,[],en
+0005.HK,2026-10-24 16:31:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/71,0.3852511069278972,up,none,[220.42],en
+0005.HK,2026-10-14 02:48:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/72,0.31595483327896207,up,none,[],en
+0005.HK,2026-11-18 12:47:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/73,0.05497344607381364,neutral,none,[217.09],en
+0005.HK,2026-10-04 13:34:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/74,0.34512323843442827,up,none,[],en
+0005.HK,2026-10-21 13:24:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/75,0.327677550724502,up,none,[218.46],en
+0005.HK,2026-10-11 03:09:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/76,0.21165224210455086,up,none,[],en
+0005.HK,2026-11-11 01:57:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/77,0.1162138070307583,neutral,none,[],en
+0005.HK,2026-11-11 23:01:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/78,0.023180038124853027,neutral,none,[212.47],en
+0005.HK,2026-10-26 10:20:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/79,0.03970190759785917,neutral,none,[],en
+0005.HK,2026-11-25 15:54:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/80,0.1546988937743075,neutral,none,[207.71],en
+0005.HK,2026-12-10 15:46:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/81,0.4884913653393157,up,none,[],en
+0005.HK,2026-11-30 05:54:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/82,0.7316394983689765,up,none,[],en
+0005.HK,2026-11-19 15:53:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/83,0.383724604372216,up,none,[208.44],en
+0005.HK,2026-11-14 22:29:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/84,0.5328284447400214,up,none,[],en
+0005.HK,2026-11-23 05:47:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/85,0.2524067152020419,up,none,[227.78],en
+0005.HK,2026-11-11 01:30:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/86,-0.5580539963421687,down,none,[],en
+0005.HK,2026-09-19 19:52:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/87,0.07304789286619907,neutral,none,[],en
+0005.HK,2026-12-04 08:07:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/88,0.3029662538233984,up,none,[201.98],en
+0005.HK,2026-12-05 22:19:00+00:00,[sample] headline about HSBC Holdings,[sample] synthetic article text,https://example.com/sample/0005.HK/89,0.28051639850970445,up,none,[],en
+1299.HK,2026-11-20 11:00:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/90,0.7147811987739127,up,none,[],en
+1299.HK,2026-09-19 05:35:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/91,-0.5991540375416029,down,none,[],en
+1299.HK,2026-10-19 14:09:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/92,0.1127867486142867,neutral,none,[],en
+1299.HK,2026-10-07 05:01:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/93,0.5663136618465052,up,none,[],en
+1299.HK,2026-10-31 22:06:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/94,0.19840906349056212,neutral,none,[],en
+1299.HK,2026-11-24 10:45:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/95,-0.18485851261801003,neutral,none,[],en
+1299.HK,2026-09-21 18:47:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/96,0.47379478370727013,up,none,[],en
+1299.HK,2026-11-18 06:16:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/97,0.08814387944990476,neutral,none,[],en
+1299.HK,2026-10-28 10:08:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/98,-1.0,down,none,[],en
+1299.HK,2026-10-20 20:18:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/99,-0.9003715367124322,down,none,[],en
+1299.HK,2026-11-22 10:08:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/100,0.8847114530073015,up,none,[],en
+1299.HK,2026-10-16 06:35:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/101,-0.25531079446968835,down,none,[],en
+1299.HK,2026-11-04 10:52:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/102,0.36213466935887256,up,none,[],en
+1299.HK,2026-09-14 16:20:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/103,-0.10736043430043174,neutral,none,[74.42],en
+1299.HK,2026-11-30 11:29:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/104,-0.1042994990166827,neutral,none,[73.34],en
+1299.HK,2026-10-13 17:11:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/105,0.049941127143943595,neutral,none,[],en
+1299.HK,2026-12-04 20:01:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/106,-0.4517924152450809,down,none,[],en
+1299.HK,2026-11-12 15:29:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/107,-0.14365269117005502,neutral,none,[],en
+1299.HK,2026-11-28 18:24:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/108,0.5402092340444913,up,none,[],en
+1299.HK,2026-12-09 12:17:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/109,-0.25518257752852286,down,none,[],en
+1299.HK,2026-09-28 22:56:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/110,-0.30755675446266784,down,none,[],en
+1299.HK,2026-12-09 03:58:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/111,-0.7382148989554227,down,none,[],en
+1299.HK,2026-10-26 16:42:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/112,-0.03899025094721355,neutral,none,[],en
+1299.HK,2026-11-23 18:33:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/113,-0.46707843112099656,down,none,[77.77],en
+1299.HK,2026-09-20 21:00:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/114,-1.0,down,none,[79.73],en
+1299.HK,2026-11-06 00:09:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/115,-0.42833102748079455,down,none,[],en
+1299.HK,2026-11-10 11:42:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/116,0.22509698615571655,up,none,[],en
+1299.HK,2026-10-03 08:02:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/117,-0.4023057281659887,down,none,[],en
+1299.HK,2026-11-22 18:40:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/118,0.07071865960957556,neutral,none,[],en
+1299.HK,2026-12-09 18:42:00+00:00,[sample] headline about AIA Group,[sample] synthetic article text,https://example.com/sample/1299.HK/119,0.11279982527908675,neutral,none,[],en
+3690.HK,2026-11-24 03:43:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/120,-0.3058024499722076,down,none,[136.84],en
+3690.HK,2026-12-08 06:47:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/121,-0.07888538188215456,neutral,none,[134.55],en
+3690.HK,2026-10-09 12:10:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/122,-0.9048440014545054,down,none,[],en
+3690.HK,2026-12-07 10:35:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/123,-1.0,down,none,[],en
+3690.HK,2026-09-21 01:03:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/124,-0.12131208626567389,neutral,none,[],en
+3690.HK,2026-10-13 19:25:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/125,0.41961547039411606,up,none,[],en
+3690.HK,2026-10-03 09:22:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/126,0.46332296207250195,up,none,[],en
+3690.HK,2026-10-11 11:16:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/127,-0.1730323523635318,neutral,none,[],en
+3690.HK,2026-10-15 23:07:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/128,-0.2251656122691882,down,none,[],en
+3690.HK,2026-09-23 15:41:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/129,0.236020041544209,up,none,[],en
+3690.HK,2026-11-13 16:18:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/130,-0.32515144915863997,down,none,[],en
+3690.HK,2026-10-13 03:21:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/131,0.4707153969049334,up,none,[124.48],en
+3690.HK,2026-09-23 09:49:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/132,0.13538780513266668,neutral,none,[],en
+3690.HK,2026-11-30 20:59:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/133,0.4067474686347979,up,none,[],en
+3690.HK,2026-10-17 18:03:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/134,-0.11390660685662356,neutral,none,[],en
+3690.HK,2026-09-20 07:26:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/135,0.01753475675069524,neutral,none,[],en
+3690.HK,2026-10-18 22:01:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/136,0.029130364133267153,neutral,none,[123.1],en
+3690.HK,2026-09-30 17:26:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/137,-0.33885487867303105,down,none,[],en
+3690.HK,2026-11-15 11:56:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/138,-0.7365502863178264,down,none,[138.21],en
+3690.HK,2026-11-02 09:05:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/139,-0.09214290862631362,neutral,none,[],en
+3690.HK,2026-11-28 19:14:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/140,-0.6769971179972063,down,none,[],en
+3690.HK,2026-12-04 06:54:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/141,-0.16303859287911351,neutral,none,[140.89],en
+3690.HK,2026-10-25 11:13:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/142,-0.7997461002954501,down,none,[126.94],en
+3690.HK,2026-11-28 20:13:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/143,1.0,up,none,[124.61],en
+3690.HK,2026-10-29 07:42:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/144,-0.21824454565220422,down,none,[],en
+3690.HK,2026-11-13 10:05:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/145,-0.211734052109234,down,none,[],en
+3690.HK,2026-10-30 14:03:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/146,-0.4485882207028745,down,none,[],en
+3690.HK,2026-11-30 08:12:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/147,-0.2457743404599677,down,none,[],en
+3690.HK,2026-11-01 09:06:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/148,-0.17981347989180618,neutral,none,[],en
+3690.HK,2026-10-16 09:49:00+00:00,[sample] headline about Meituan,[sample] synthetic article text,https://example.com/sample/3690.HK/149,0.21360770022919315,up,none,[],en
+005930.KS,2026-10-12 07:33:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/150,0.8989104488188098,up,none,[159927.55],en
+005930.KS,2026-11-24 16:48:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/151,-0.823693406540489,down,none,[],en
+005930.KS,2026-11-19 19:00:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/152,0.6611618373380808,up,none,[151820.24],en
+005930.KS,2026-10-24 20:41:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/153,0.2112143896339981,up,none,[],en
+005930.KS,2026-10-13 17:47:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/154,-0.38318631038585305,down,none,[],en
+005930.KS,2026-11-19 13:41:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/155,0.5016906568530163,up,none,[],en
+005930.KS,2026-10-15 17:20:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/156,0.18728744128180486,neutral,none,[159235.3],en
+005930.KS,2026-10-07 22:40:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/157,-0.1519510674606755,neutral,none,[153723.8],en
+005930.KS,2026-11-13 12:36:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/158,0.3594037855814894,up,none,[],en
+005930.KS,2026-11-10 02:49:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/159,0.21942872310306602,up,none,[151711.02],en
+005930.KS,2026-11-03 11:17:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/160,0.7067655829232051,up,none,[],en
+005930.KS,2026-10-14 16:39:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/161,-1.0,down,none,[],en
+005930.KS,2026-11-05 00:47:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/162,0.595089023095756,up,none,[167335.02],en
+005930.KS,2026-10-11 12:42:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/163,-0.08171242458259956,neutral,none,[],en
+005930.KS,2026-12-06 12:07:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/164,-0.6511857765328004,down,none,[164256.26],en
+005930.KS,2026-11-09 03:10:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/165,-0.1783951768197697,neutral,none,[],en
+005930.KS,2026-11-19 10:47:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/166,-0.2722304450071189,down,none,[],en
+005930.KS,2026-11-23 11:12:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/167,0.2664336039870164,up,none,[160246.0],en
+005930.KS,2026-10-02 15:25:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/168,1.0,up,none,[],en
+005930.KS,2026-10-01 08:29:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/169,-1.0,down,none,[],en
+005930.KS,2026-10-06 00:53:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/170,0.297695147362383,up,none,[159804.75],en
+005930.KS,2026-10-15 13:04:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/171,0.19851238052208434,neutral,none,[158813.59],en
+005930.KS,2026-09-19 12:19:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/172,0.469857843401622,up,none,[157663.76],en
+005930.KS,2026-10-30 16:16:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/173,-0.4406480255197817,down,none,[151792.91],en
+005930.KS,2026-11-18 09:34:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/174,0.5101943656409892,up,none,[158950.97],en
+005930.KS,2026-10-17 08:21:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/175,0.06862448834127613,neutral,none,[163752.83],en
+005930.KS,2026-11-11 05:50:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/176,0.5930675574829548,up,none,[159427.26],en
+005930.KS,2026-10-16 06:01:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/177,0.8895301039281912,up,none,[],en
+005930.KS,2026-11-10 16:49:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/178,0.02255400060669832,neutral,none,[],en
+005930.KS,2026-09-24 07:42:00+00:00,[sample] headline about Samsung Electronics,[sample] synthetic article text,https://example.com/sample/005930.KS/179,0.5631061931738409,up,none,[],en
+000660.KS,2026-11-04 00:22:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/180,0.014366516223208914,neutral,none,[509837.07],en
+000660.KS,2026-10-06 00:33:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/181,-0.048947633168970994,neutral,none,[],en
+000660.KS,2026-12-06 09:03:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/182,0.9697806787243498,up,none,[],en
+000660.KS,2026-10-01 09:45:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/183,-0.4124480490033228,down,none,[527966.13],en
+000660.KS,2026-10-18 08:09:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/184,0.9997015238898245,up,none,[473040.49],en
+000660.KS,2026-09-23 01:05:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/185,0.2623190600824931,up,none,[526104.58],en
+000660.KS,2026-12-03 19:04:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/186,0.08853963963090934,neutral,none,[],en
+000660.KS,2026-09-21 18:12:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/187,0.27070555541895996,up,none,[472233.6],en
+000660.KS,2026-11-25 07:19:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/188,0.3934251230590629,up,none,[],en
+000660.KS,2026-11-17 15:44:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/189,-0.3940498230012824,down,none,[],en
+000660.KS,2026-11-30 12:26:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/190,0.20951947485291011,up,none,[],en
+000660.KS,2026-12-04 00:35:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/191,0.5263385804435249,up,none,[],en
+000660.KS,2026-10-23 07:39:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/192,0.07881266298682406,neutral,none,[],en
+000660.KS,2026-10-06 03:54:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/193,0.4406147758600665,up,none,[],en
+000660.KS,2026-09-18 18:40:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/194,0.09258146986700747,neutral,none,[],en
+000660.KS,2026-11-11 04:49:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/195,1.0,up,none,[],en
+000660.KS,2026-11-29 06:13:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/196,0.10622561316962367,neutral,none,[506350.95],en
+000660.KS,2026-10-19 11:41:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/197,-0.48521328237013595,down,none,[489680.78],en
+000660.KS,2026-11-19 18:51:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/198,0.42408687527215005,up,none,[],en
+000660.KS,2026-09-17 19:05:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/199,-0.17123405450828158,neutral,none,[500840.04],en
+000660.KS,2026-10-12 02:49:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/200,0.14562356268284146,neutral,none,[],en
+000660.KS,2026-11-30 06:29:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/201,0.3027005165333518,up,none,[],en
+000660.KS,2026-09-28 13:34:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/202,0.8438898934151624,up,none,[],en
+000660.KS,2026-10-25 05:48:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/203,-0.3152834334384851,down,none,[],en
+000660.KS,2026-11-20 11:23:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/204,1.0,up,none,[489481.34],en
+000660.KS,2026-09-26 06:06:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/205,0.019378457989183213,neutral,none,[],en
+000660.KS,2026-09-23 22:29:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/206,-0.020300717611229726,neutral,none,[],en
+000660.KS,2026-12-04 14:16:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/207,0.15610022831676834,neutral,none,[],en
+000660.KS,2026-11-07 23:36:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/208,0.43745503013784925,up,none,[497546.03],en
+000660.KS,2026-09-24 13:45:00+00:00,[sample] headline about SK Hynix,[sample] synthetic article text,https://example.com/sample/000660.KS/209,0.30838426309221784,up,none,[],en
+035420.KS,2026-10-02 03:21:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/210,0.8281834857095721,up,none,[180574.93],en
+035420.KS,2026-10-26 04:27:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/211,0.1428391876634876,neutral,none,[],en
+035420.KS,2026-11-27 19:30:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/212,-0.3536278026178337,down,none,[196976.9],en
+035420.KS,2026-12-02 05:30:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/213,0.37656911756018285,up,none,[],en
+035420.KS,2026-11-23 06:03:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/214,-0.3740318236153935,down,none,[185980.6],en
+035420.KS,2026-12-04 19:02:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/215,0.011199836508377635,neutral,none,[],en
+035420.KS,2026-10-27 14:04:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/216,-0.05117647841725914,neutral,none,[],en
+035420.KS,2026-11-26 16:51:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/217,-0.1823542094911948,neutral,none,[202304.66],en
+035420.KS,2026-12-01 21:33:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/218,-0.298667296483562,down,none,[187369.6],en
+035420.KS,2026-10-04 13:34:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/219,0.3115010606509128,up,none,[],en
+035420.KS,2026-09-28 14:57:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/220,0.5927716686304944,up,none,[],en
+035420.KS,2026-11-14 03:59:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/221,0.06379961638362781,neutral,none,[203459.52],en
+035420.KS,2026-10-07 20:58:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/222,0.2184417280251007,up,none,[],en
+035420.KS,2026-11-11 12:18:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/223,0.4279365605395067,up,none,[],en
+035420.KS,2026-11-29 14:34:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/224,-0.21484417070935757,down,none,[],en
+035420.KS,2026-10-30 00:33:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/225,0.0015114727494850717,neutral,none,[],en
+035420.KS,2026-10-26 22:44:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/226,-0.3409978122752871,down,none,[],en
+035420.KS,2026-10-19 10:17:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/227,0.9237061243055724,up,none,[],en
+035420.KS,2026-09-28 08:21:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/228,0.3396464403349596,up,none,[],en
+035420.KS,2026-11-17 01:35:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/229,0.40029094380503555,up,none,[],en
+035420.KS,2026-11-01 02:26:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/230,-0.8864645777287103,down,none,[],en
+035420.KS,2026-09-13 18:02:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/231,-0.1718784093769572,neutral,none,[],en
+035420.KS,2026-10-09 18:55:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/232,0.041731301375618333,neutral,none,[195946.65],en
+035420.KS,2026-10-25 13:52:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/233,-0.3759431482989942,down,none,[],en
+035420.KS,2026-11-12 23:51:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/234,0.08200328027409036,neutral,none,[185102.1],en
+035420.KS,2026-09-20 14:30:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/235,-0.24778874690677133,down,none,[],en
+035420.KS,2026-10-24 12:46:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/236,-0.0948674489998657,neutral,none,[],en
+035420.KS,2026-10-29 08:48:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/237,0.23296324414157457,up,none,[],en
+035420.KS,2026-12-10 09:39:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/238,0.6698239145708355,up,none,[],en
+035420.KS,2026-11-11 14:33:00+00:00,[sample] headline about NAVER,[sample] synthetic article text,https://example.com/sample/035420.KS/239,-0.6144645646754338,down,none,[],en
+005380.KS,2026-12-07 05:10:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/240,-0.6594492116689261,down,none,[],en
+005380.KS,2026-11-01 14:16:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/241,-0.5415751130278603,down,none,[],en
+005380.KS,2026-11-02 21:28:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/242,-0.5357346087105513,down,none,[],en
+005380.KS,2026-10-26 15:02:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/243,0.15408981509933908,neutral,none,[],en
+005380.KS,2026-11-01 15:38:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/244,0.41215614416350077,up,none,[],en
+005380.KS,2026-10-26 02:28:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/245,0.07814703418377854,neutral,none,[],en
+005380.KS,2026-10-22 17:29:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/246,0.32110864472623185,up,none,[462207.73],en
+005380.KS,2026-11-01 17:02:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/247,-0.5656574795114107,down,none,[],en
+005380.KS,2026-09-30 03:05:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/248,-0.7469311300130452,down,none,[],en
+005380.KS,2026-11-09 09:03:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/249,0.6462970519445372,up,none,[],en
+005380.KS,2026-10-24 17:05:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/250,-0.420251766979952,down,none,[],en
+005380.KS,2026-10-29 22:56:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/251,-0.5155704399551665,down,none,[],en
+005380.KS,2026-10-28 00:16:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/252,-0.05190363388794165,neutral,none,[503569.44],en
+005380.KS,2026-12-09 18:05:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/253,0.22303905077769856,up,none,[],en
+005380.KS,2026-11-16 00:31:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/254,0.06345845635406577,neutral,none,[],en
+005380.KS,2026-11-01 11:21:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/255,0.8491259090799113,up,none,[],en
+005380.KS,2026-10-04 05:47:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/256,0.029926951063288448,neutral,none,[],en
+005380.KS,2026-09-19 22:32:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/257,-0.3089784885597376,down,none,[],en
+005380.KS,2026-10-05 23:54:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/258,0.7721367732512256,up,none,[],en
+005380.KS,2026-09-23 05:29:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/259,-1.0,down,none,[],en
+005380.KS,2026-11-13 01:55:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/260,0.01638629064415517,neutral,none,[],en
+005380.KS,2026-10-04 05:18:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/261,-0.003765474905599591,neutral,none,[],en
+005380.KS,2026-11-19 19:02:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/262,-0.2382292779655479,down,none,[],en
+005380.KS,2026-09-26 04:00:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/263,-0.42313799225371956,down,none,[],en
+005380.KS,2026-11-14 08:53:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/264,-0.024073679997601998,neutral,none,[],en
+005380.KS,2026-11-15 14:48:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/265,-0.3276599537858439,down,none,[505535.65],en
+005380.KS,2026-10-09 03:55:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/266,1.0,up,none,[],en
+005380.KS,2026-12-07 19:54:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/267,-0.12144801413328729,neutral,none,[],en
+005380.KS,2026-11-02 02:55:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/268,0.3430988419300651,up,none,[],en
+005380.KS,2026-10-15 10:57:00+00:00,[sample] headline about Hyundai Motor,[sample] synthetic article text,https://example.com/sample/005380.KS/269,-0.011098083456835169,neutral,none,[],en
+035720.KS,2026-10-30 19:16:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/270,-0.6173815381625203,down,none,[94572.56],en
+035720.KS,2026-11-14 19:06:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/271,-0.15954330189131097,neutral,none,[97885.55],en
+035720.KS,2026-10-06 12:24:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/272,0.2989079396199098,up,none,[],en
+035720.KS,2026-10-21 20:03:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/273,0.5424632679969414,up,none,[],en
+035720.KS,2026-12-02 02:03:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/274,-0.36316422420660666,down,none,[93004.48],en
+035720.KS,2026-10-09 14:35:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/275,0.5799843003680235,up,none,[],en
+035720.KS,2026-09-17 06:41:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/276,0.17385261340625868,neutral,none,[],en
+035720.KS,2026-10-23 04:21:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/277,1.0,up,none,[],en
+035720.KS,2026-10-18 08:13:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/278,-0.4545779309850618,down,none,[],en
+035720.KS,2026-11-10 06:54:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/279,-0.6347926811905691,down,none,[],en
+035720.KS,2026-11-12 14:35:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/280,-0.019585093293509066,neutral,none,[93782.34],en
+035720.KS,2026-11-02 13:36:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/281,-0.6622628508210733,down,none,[],en
+035720.KS,2026-11-08 04:48:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/282,-0.5988124165204776,down,none,[],en
+035720.KS,2026-09-23 04:39:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/283,-0.1734838060316765,neutral,none,[86797.92],en
+035720.KS,2026-10-23 14:14:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/284,-0.4572272781692029,down,none,[],en
+035720.KS,2026-10-13 14:54:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/285,0.39921657123087156,up,none,[],en
+035720.KS,2026-10-18 09:20:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/286,0.03973976033434515,neutral,none,[],en
+035720.KS,2026-10-15 07:55:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/287,-0.03878575542004536,neutral,none,[],en
+035720.KS,2026-12-09 13:06:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/288,0.00822181410261726,neutral,none,[91344.2],en
+035720.KS,2026-09-27 14:03:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/289,-0.27511290520202886,down,none,[],en
+035720.KS,2026-10-31 09:28:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/290,-0.4243105582072519,down,none,[],en
+035720.KS,2026-12-10 09:49:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/291,-0.07406414604104511,neutral,none,[],en
+035720.KS,2026-09-23 19:43:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/292,-0.4319024750092906,down,none,[],en
+035720.KS,2026-09-21 20:50:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/293,-0.6817972147945088,down,none,[],en
+035720.KS,2026-11-04 07:37:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/294,-0.14269187549151388,neutral,none,[],en
+035720.KS,2026-11-08 21:44:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/295,-0.22240477339971776,down,none,[93248.72],en
+035720.KS,2026-11-16 22:28:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/296,0.14505385188414896,neutral,none,[],en
+035720.KS,2026-09-26 23:35:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/297,-1.0,down,none,[92047.72],en
+035720.KS,2026-11-10 05:36:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/298,0.094142875840024,neutral,none,[],en
+035720.KS,2026-11-17 20:01:00+00:00,[sample] headline about Kakao,[sample] synthetic article text,https://example.com/sample/035720.KS/299,-0.19094720608806492,neutral,none,[],en

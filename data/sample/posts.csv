@@ -1,0 +1,327 @@
+post_id,exchange,source,ticker,ts_utc,text,likes,reposts,views,author,author_followers,sentiment,direction,position,levels,language
+s0,HK,lihkg,0700.HK,2026-12-03 02:02:00+00:00,"[sample] holding Tencent Holdings, target n/a",129.0,,,user222,,0.35326625644891374,up,none,[],en
+s1,HK,lihkg,0700.HK,2026-12-06 19:38:00+00:00,[sample] bullish on Tencent Holdings,127.0,,,user88,,0.05746695579050637,neutral,long,[500.15],en
+s2,HK,lihkg,0700.HK,2026-12-08 10:40:00+00:00,"[sample] holding Tencent Holdings, target n/a",107.0,,,user231,,-0.8673057484685976,down,none,[],en
+s3,HK,lihkg,0700.HK,2026-12-02 14:37:00+00:00,"[sample] bearish on Tencent Holdings, expect pullback",197.0,,,user323,,-0.08477535785022204,neutral,none,[547.34],en
+s4,HK,lihkg,0700.HK,2026-12-03 11:49:00+00:00,[sample] Tencent Holdings looks range-bound,135.0,,,user301,,-0.23116985276064347,down,none,[],en
+s5,HK,lihkg,0700.HK,2026-12-04 06:07:00+00:00,"[sample] holding Tencent Holdings, target 536.66",23.0,,,user111,,1.0,up,none,[536.66],en
+s6,HK,lihkg,0700.HK,2026-12-09 12:16:00+00:00,[sample] bullish on Tencent Holdings,8.0,,,user81,,0.5097554588323148,up,none,[504.78],en
+s7,HK,lihkg,0700.HK,2026-12-03 05:26:00+00:00,[sample] Tencent Holdings looks range-bound,56.0,,,user306,,-0.5260003596764241,down,long,[533.91],en
+s8,HK,lihkg,0700.HK,2026-12-05 23:48:00+00:00,"[sample] holding Tencent Holdings, target 542.84",10.0,,,user351,,-0.5987941445170786,down,none,[542.84],en
+s9,HK,lihkg,0700.HK,2026-12-02 09:36:00+00:00,"[sample] bearish on Tencent Holdings, expect pullback",43.0,,,user332,,-0.808479700082473,down,none,[],en
+s10,HK,lihkg,0700.HK,2026-12-03 20:00:00+00:00,[sample] Tencent Holdings looks range-bound,92.0,,,user81,,-0.9106751709623192,down,short,[],en
+s11,HK,lihkg,0700.HK,2026-12-03 16:40:00+00:00,[sample] Tencent Holdings looks range-bound,54.0,,,user209,,0.28835418077170083,up,none,[],en
+s12,HK,lihkg,0700.HK,2026-12-08 05:48:00+00:00,[sample] Tencent Holdings looks range-bound,87.0,,,user303,,0.2779560156497213,up,none,[],en
+s13,HK,aastocks_forum,0700.HK,2026-12-04 08:59:00+00:00,"[sample] bearish on Tencent Holdings, expect pullback",143.0,,1913.0,user249,,0.25054271631123287,up,short,[549.39],en
+s14,HK,aastocks_forum,0700.HK,2026-12-08 03:45:00+00:00,[sample] Tencent Holdings looks range-bound,151.0,,1404.0,user375,,-0.2883492444637511,down,none,[],en
+s15,HK,aastocks_forum,0700.HK,2026-12-07 07:46:00+00:00,"[sample] holding Tencent Holdings, target n/a",195.0,,2101.0,user273,,0.5501853403486116,up,none,[],en
+s16,HK,aastocks_forum,0700.HK,2026-12-06 16:56:00+00:00,[sample] shorting Tencent Holdings below n/a,24.0,,4221.0,user164,,0.28668123508647253,up,long,[],en
+s17,HK,aastocks_forum,0700.HK,2026-12-05 10:41:00+00:00,[sample] Tencent Holdings looks range-bound,178.0,,2315.0,user7,,-0.4277632264542879,down,long,[],en
+s18,HK,aastocks_forum,0700.HK,2026-12-11 18:09:00+00:00,"[sample] bearish on Tencent Holdings, expect pullback",105.0,,2708.0,user1,,-0.6880216657865741,down,short,[522.24],en
+s19,HK,aastocks_forum,0700.HK,2026-12-10 17:02:00+00:00,[sample] bullish on Tencent Holdings,93.0,,2764.0,user133,,-0.7312286924270763,down,none,[],en
+s20,HK,aastocks_forum,0700.HK,2026-12-09 17:46:00+00:00,[sample] bullish on Tencent Holdings,29.0,,4424.0,user392,,0.14945907629207542,neutral,none,[501.89],en
+s21,HK,aastocks_forum,0700.HK,2026-12-06 06:18:00+00:00,"[sample] holding Tencent Holdings, target 564.74",80.0,,1059.0,user347,,-0.8321781966651004,down,none,[564.74],en
+s22,HK,aastocks_forum,0700.HK,2026-12-05 17:28:00+00:00,"[sample] bearish on Tencent Holdings, expect pullback",29.0,,2166.0,user398,,0.2466338969195495,up,none,[],en
+s23,HK,aastocks_forum,0700.HK,2026-12-07 03:17:00+00:00,"[sample] bearish on Tencent Holdings, expect pullback",78.0,,2860.0,user245,,-0.08393703471315561,neutral,none,[560.91],en
+s24,HK,aastocks_forum,0700.HK,2026-12-04 21:57:00+00:00,[sample] bullish on Tencent Holdings,91.0,,1684.0,user62,,-0.28386107162635077,down,none,[],en
+s25,HK,aastocks_forum,0700.HK,2026-12-03 17:39:00+00:00,"[sample] bearish on Tencent Holdings, expect pullback",155.0,,4996.0,user222,,0.6842346968825649,up,long,[],en
+s26,HK,lihkg,9988.HK,2026-12-02 08:45:00+00:00,"[sample] holding Alibaba Group, target n/a",89.0,,,user335,,0.09796603222198452,neutral,none,[],en
+s27,HK,lihkg,9988.HK,2026-12-04 04:38:00+00:00,[sample] bullish on Alibaba Group,64.0,,,user393,,0.562397982585619,up,none,[],en
+s28,HK,lihkg,9988.HK,2026-12-02 07:44:00+00:00,"[sample] holding Alibaba Group, target n/a",44.0,,,user398,,0.5132128402736094,up,long,[],en
+s29,HK,lihkg,9988.HK,2026-12-10 15:55:00+00:00,[sample] bullish on Alibaba Group,134.0,,,user355,,-0.27601313407971106,down,none,[108.98],en
+s30,HK,lihkg,9988.HK,2026-12-01 23:42:00+00:00,[sample] shorting Alibaba Group below n/a,82.0,,,user362,,0.03288583759383079,neutral,none,[],en
+s31,HK,lihkg,9988.HK,2026-12-08 20:22:00+00:00,"[sample] bearish on Alibaba Group, expect pullback",153.0,,,user358,,0.1601458420036124,neutral,none,[],en
+s32,HK,lihkg,9988.HK,2026-12-04 11:00:00+00:00,[sample] bullish on Alibaba Group,12.0,,,user365,,0.8449113102205077,up,none,[],en
+s33,HK,lihkg,9988.HK,2026-12-10 06:39:00+00:00,"[sample] bearish on Alibaba Group, expect pullback",61.0,,,user358,,-0.6305618656735675,down,none,[],en
+s34,HK,lihkg,9988.HK,2026-12-08 08:07:00+00:00,"[sample] holding Alibaba Group, target n/a",82.0,,,user387,,0.46066509893884255,up,long,[],en
+s35,HK,lihkg,9988.HK,2026-12-11 11:08:00+00:00,[sample] shorting Alibaba Group below n/a,66.0,,,user301,,-0.1953854710666606,neutral,none,[],en
+s36,HK,lihkg,9988.HK,2026-12-10 00:09:00+00:00,[sample] bullish on Alibaba Group,86.0,,,user96,,1.0,up,long,[],en
+s37,HK,lihkg,9988.HK,2026-12-11 18:46:00+00:00,[sample] bullish on Alibaba Group,68.0,,,user372,,0.6144075013583026,up,none,[],en
+s38,HK,lihkg,9988.HK,2026-12-03 17:46:00+00:00,[sample] Alibaba Group looks range-bound,128.0,,,user141,,0.33701160115809836,up,none,[],en
+s39,HK,lihkg,9988.HK,2026-12-03 15:07:00+00:00,"[sample] holding Alibaba Group, target 116.42",64.0,,,user90,,0.46899947252670665,up,none,[116.42],en
+s40,HK,lihkg,9988.HK,2026-12-08 07:29:00+00:00,[sample] bullish on Alibaba Group,174.0,,,user35,,0.2924138185298065,up,none,[],en
+s41,HK,lihkg,9988.HK,2026-12-08 03:07:00+00:00,[sample] shorting Alibaba Group below n/a,103.0,,,user98,,0.5647904271137295,up,none,[],en
+s42,HK,lihkg,9988.HK,2026-12-11 01:20:00+00:00,"[sample] holding Alibaba Group, target n/a",199.0,,,user185,,0.022094959778019552,neutral,none,[],en
+s43,HK,lihkg,9988.HK,2026-12-04 08:57:00+00:00,[sample] shorting Alibaba Group below 120.4,20.0,,,user250,,-0.27407956242185155,down,long,[120.4],en
+s44,HK,lihkg,9988.HK,2026-12-05 08:30:00+00:00,[sample] Alibaba Group looks range-bound,178.0,,,user166,,0.18943845601008696,neutral,none,[],en
+s45,HK,lihkg,9988.HK,2026-12-03 23:01:00+00:00,"[sample] holding Alibaba Group, target n/a",67.0,,,user291,,-0.047749036654822184,neutral,none,[],en
+s46,HK,lihkg,9988.HK,2026-12-03 04:05:00+00:00,"[sample] holding Alibaba Group, target n/a",163.0,,,user205,,-0.2776129720851026,down,long,[],en
+s47,HK,lihkg,9988.HK,2026-12-04 04:09:00+00:00,[sample] bullish on Alibaba Group,120.0,,,user317,,-0.25406049620784343,down,none,[],en
+s48,HK,aastocks_forum,9988.HK,2026-12-08 22:57:00+00:00,[sample] Alibaba Group looks range-bound,139.0,,1549.0,user338,,-0.26572845115339744,down,none,[],en
+s49,HK,aastocks_forum,9988.HK,2026-12-07 03:57:00+00:00,"[sample] holding Alibaba Group, target 119.01",145.0,,1278.0,user138,,0.7663139461965639,up,none,[119.01],en
+s50,HK,aastocks_forum,9988.HK,2026-12-06 16:55:00+00:00,"[sample] bearish on Alibaba Group, expect pullback",130.0,,3127.0,user220,,-0.13451291561332618,neutral,none,[113.27],en
+s51,HK,aastocks_forum,9988.HK,2026-12-09 15:31:00+00:00,[sample] bullish on Alibaba Group,15.0,,1032.0,user109,,-0.9234980885953135,down,none,[],en
+s52,HK,aastocks_forum,9988.HK,2026-12-08 04:32:00+00:00,[sample] bullish on Alibaba Group,92.0,,571.0,user355,,-0.4974672219081646,down,short,[],en
+s53,HK,aastocks_forum,9988.HK,2026-12-04 22:01:00+00:00,[sample] shorting Alibaba Group below n/a,136.0,,4974.0,user338,,0.43359090705600634,up,long,[],en
+s54,HK,aastocks_forum,9988.HK,2026-12-03 07:45:00+00:00,[sample] shorting Alibaba Group below 121.19,116.0,,3323.0,user205,,-0.120684727350683,neutral,short,[121.19],en
+s55,HK,aastocks_forum,9988.HK,2026-12-07 11:56:00+00:00,[sample] Alibaba Group looks range-bound,138.0,,3685.0,user396,,0.0083753545358711,neutral,none,[118.35],en
+s56,HK,aastocks_forum,9988.HK,2026-12-05 05:29:00+00:00,[sample] bullish on Alibaba Group,25.0,,1116.0,user78,,0.5736888408999048,up,none,[],en
+s57,HK,aastocks_forum,9988.HK,2026-12-05 21:20:00+00:00,"[sample] holding Alibaba Group, target 110.55",22.0,,2415.0,user218,,-0.1680623013131718,neutral,long,[110.55],en
+s58,HK,aastocks_forum,9988.HK,2026-12-05 21:14:00+00:00,"[sample] bearish on Alibaba Group, expect pullback",44.0,,2497.0,user314,,0.38284776294605455,up,none,[112.92],en
+s59,HK,aastocks_forum,9988.HK,2026-12-04 20:03:00+00:00,[sample] shorting Alibaba Group below 110.43,148.0,,4221.0,user384,,-0.7505297168107573,down,long,[110.43],en
+s60,HK,aastocks_forum,9988.HK,2026-12-11 02:39:00+00:00,[sample] Alibaba Group looks range-bound,169.0,,2670.0,user11,,0.5742476492901755,up,none,[],en
+s61,HK,lihkg,0005.HK,2026-12-04 04:43:00+00:00,"[sample] holding HSBC Holdings, target n/a",155.0,,,user124,,0.7511777356379974,up,long,[],en
+s62,HK,lihkg,0005.HK,2026-12-03 07:17:00+00:00,"[sample] holding HSBC Holdings, target n/a",51.0,,,user67,,-0.6436954065577978,down,long,[],en
+s63,HK,lihkg,0005.HK,2026-12-11 15:21:00+00:00,[sample] bullish on HSBC Holdings,2.0,,,user269,,0.5699859930314622,up,none,[],en
+s64,HK,lihkg,0005.HK,2026-12-11 14:32:00+00:00,[sample] HSBC Holdings looks range-bound,33.0,,,user93,,-0.3345914915193029,down,none,[208.88],en
+s65,HK,lihkg,0005.HK,2026-12-10 19:55:00+00:00,"[sample] bearish on HSBC Holdings, expect pullback",95.0,,,user56,,-0.20651566250722753,down,none,[208.44],en
+s66,HK,lihkg,0005.HK,2026-12-07 18:12:00+00:00,"[sample] holding HSBC Holdings, target 208.63",143.0,,,user188,,0.017575289695254483,neutral,long,[208.63],en
+s67,HK,lihkg,0005.HK,2026-12-10 15:30:00+00:00,"[sample] bearish on HSBC Holdings, expect pullback",39.0,,,user234,,-0.1459961307133386,neutral,none,[198.98],en
+s68,HK,lihkg,0005.HK,2026-12-11 09:32:00+00:00,"[sample] bearish on HSBC Holdings, expect pullback",98.0,,,user335,,-0.1604765003581721,neutral,long,[],en
+s69,HK,lihkg,0005.HK,2026-12-04 16:18:00+00:00,[sample] shorting HSBC Holdings below n/a,198.0,,,user270,,0.0016428922245459194,neutral,none,[],en
+s70,HK,lihkg,0005.HK,2026-12-08 08:48:00+00:00,[sample] HSBC Holdings looks range-bound,75.0,,,user297,,-0.0036580663474737266,neutral,none,[214.03],en
+s71,HK,lihkg,0005.HK,2026-12-07 03:42:00+00:00,"[sample] holding HSBC Holdings, target n/a",67.0,,,user16,,-0.09738011336534344,neutral,short,[],en
+s72,HK,lihkg,0005.HK,2026-12-04 02:37:00+00:00,"[sample] holding HSBC Holdings, target n/a",34.0,,,user292,,0.09692039720525482,neutral,long,[],en
+s73,HK,lihkg,0005.HK,2026-12-04 17:08:00+00:00,"[sample] holding HSBC Holdings, target n/a",171.0,,,user2,,0.6053409544817787,up,none,[],en
+s74,HK,lihkg,0005.HK,2026-12-04 04:07:00+00:00,[sample] shorting HSBC Holdings below n/a,157.0,,,user83,,0.47392492209202763,up,none,[],en
+s75,HK,lihkg,0005.HK,2026-12-03 16:02:00+00:00,[sample] bullish on HSBC Holdings,78.0,,,user87,,0.04813062488448623,neutral,short,[203.14],en
+s76,HK,lihkg,0005.HK,2026-12-10 00:41:00+00:00,[sample] shorting HSBC Holdings below 218.04,79.0,,,user297,,0.6788887751519999,up,long,[218.04],en
+s77,HK,lihkg,0005.HK,2026-12-07 17:51:00+00:00,"[sample] holding HSBC Holdings, target n/a",15.0,,,user380,,0.5047710769347009,up,none,[],en
+s78,HK,lihkg,0005.HK,2026-12-10 22:19:00+00:00,[sample] bullish on HSBC Holdings,135.0,,,user27,,-0.4477404552393495,down,none,[],en
+s79,HK,lihkg,0005.HK,2026-12-10 03:54:00+00:00,[sample] bullish on HSBC Holdings,47.0,,,user119,,-0.5325221849777797,down,none,[],en
+s80,HK,lihkg,0005.HK,2026-12-05 23:59:00+00:00,[sample] bullish on HSBC Holdings,46.0,,,user94,,0.2095103019289903,up,none,[219.86],en
+s81,HK,lihkg,0005.HK,2026-12-05 19:09:00+00:00,[sample] shorting HSBC Holdings below n/a,177.0,,,user94,,0.14920480081547785,neutral,none,[],en
+s82,HK,lihkg,0005.HK,2026-12-03 09:47:00+00:00,"[sample] bearish on HSBC Holdings, expect pullback",118.0,,,user190,,0.29982943711017906,up,none,[],en
+s83,HK,aastocks_forum,0005.HK,2026-12-06 02:26:00+00:00,"[sample] holding HSBC Holdings, target 206.54",147.0,,682.0,user388,,0.03916034586946558,neutral,none,[206.54],en
+s84,HK,aastocks_forum,0005.HK,2026-12-09 20:01:00+00:00,"[sample] bearish on HSBC Holdings, expect pullback",181.0,,4640.0,user352,,0.07466551305119142,neutral,none,[221.71],en
+s85,HK,aastocks_forum,0005.HK,2026-12-01 23:47:00+00:00,[sample] shorting HSBC Holdings below n/a,118.0,,4746.0,user141,,-0.5513803386336783,down,none,[],en
+s86,HK,aastocks_forum,0005.HK,2026-12-08 19:50:00+00:00,"[sample] holding HSBC Holdings, target n/a",179.0,,335.0,user154,,1.0,up,none,[],en
+s87,HK,aastocks_forum,0005.HK,2026-12-11 01:43:00+00:00,[sample] HSBC Holdings looks range-bound,117.0,,4385.0,user20,,-0.0664434023111997,neutral,none,[],en
+s88,HK,aastocks_forum,0005.HK,2026-12-04 17:53:00+00:00,[sample] bullish on HSBC Holdings,12.0,,3323.0,user222,,0.654530474139701,up,long,[],en
+s89,HK,aastocks_forum,0005.HK,2026-12-06 11:21:00+00:00,[sample] bullish on HSBC Holdings,56.0,,3669.0,user375,,-0.5923487340650274,down,none,[217.52],en
+s90,HK,aastocks_forum,0005.HK,2026-12-10 05:12:00+00:00,[sample] shorting HSBC Holdings below 202.58,119.0,,1679.0,user311,,0.523925552273995,up,long,[202.58],en
+s91,HK,aastocks_forum,0005.HK,2026-12-11 18:35:00+00:00,[sample] HSBC Holdings looks range-bound,35.0,,4883.0,user110,,0.44015347604628197,up,none,[],en
+s92,HK,aastocks_forum,0005.HK,2026-12-08 01:11:00+00:00,"[sample] bearish on HSBC Holdings, expect pullback",109.0,,3040.0,user74,,-0.16559019702607453,neutral,long,[],en
+s93,HK,aastocks_forum,0005.HK,2026-12-08 23:44:00+00:00,[sample] shorting HSBC Holdings below 204.57,158.0,,1967.0,user387,,0.7348769689925081,up,short,[204.57],en
+s94,HK,aastocks_forum,0005.HK,2026-12-03 10:14:00+00:00,"[sample] bearish on HSBC Holdings, expect pullback",18.0,,4207.0,user163,,-0.7811517434620804,down,long,[],en
+s95,HK,aastocks_forum,0005.HK,2026-12-07 06:12:00+00:00,[sample] HSBC Holdings looks range-bound,56.0,,130.0,user16,,0.30120969298454275,up,none,[],en
+s96,HK,aastocks_forum,0005.HK,2026-12-04 05:15:00+00:00,[sample] bullish on HSBC Holdings,138.0,,3035.0,user69,,0.25895209408906655,up,none,[],en
+s97,HK,aastocks_forum,0005.HK,2026-12-08 12:40:00+00:00,[sample] HSBC Holdings looks range-bound,23.0,,172.0,user59,,0.7539597086174333,up,none,[],en
+s98,HK,aastocks_forum,0005.HK,2026-12-06 23:05:00+00:00,[sample] shorting HSBC Holdings below n/a,155.0,,2686.0,user15,,0.3236974744713366,up,long,[],en
+s99,HK,aastocks_forum,0005.HK,2026-12-09 00:36:00+00:00,"[sample] holding HSBC Holdings, target 209.93",104.0,,642.0,user227,,0.6983352359740956,up,none,[209.93],en
+s100,HK,lihkg,1299.HK,2026-12-04 08:50:00+00:00,"[sample] holding AIA Group, target n/a",112.0,,,user268,,-0.4651150356472891,down,none,[],en
+s101,HK,lihkg,1299.HK,2026-12-07 04:39:00+00:00,[sample] AIA Group looks range-bound,95.0,,,user3,,0.08732909372680955,neutral,none,[],en
+s102,HK,lihkg,1299.HK,2026-12-06 21:34:00+00:00,"[sample] bearish on AIA Group, expect pullback",165.0,,,user146,,-0.5307149496947168,down,none,[],en
+s103,HK,lihkg,1299.HK,2026-12-02 14:03:00+00:00,[sample] AIA Group looks range-bound,24.0,,,user337,,-0.2796294099348744,down,none,[],en
+s104,HK,lihkg,1299.HK,2026-12-08 13:02:00+00:00,[sample] shorting AIA Group below n/a,82.0,,,user262,,-0.4187660372197451,down,short,[],en
+s105,HK,lihkg,1299.HK,2026-12-05 05:09:00+00:00,"[sample] bearish on AIA Group, expect pullback",104.0,,,user338,,0.7646767270534074,up,long,[76.69],en
+s106,HK,lihkg,1299.HK,2026-12-02 01:43:00+00:00,"[sample] holding AIA Group, target n/a",199.0,,,user156,,-0.25694506447047977,down,none,[],en
+s107,HK,lihkg,1299.HK,2026-12-05 14:59:00+00:00,"[sample] holding AIA Group, target 78.01",21.0,,,user208,,0.5748518914839109,up,none,[78.01],en
+s108,HK,lihkg,1299.HK,2026-12-05 23:07:00+00:00,[sample] bullish on AIA Group,180.0,,,user22,,0.39702923226356085,up,none,[],en
+s109,HK,lihkg,1299.HK,2026-12-02 02:13:00+00:00,[sample] bullish on AIA Group,163.0,,,user124,,-0.6279729277176329,down,none,[],en
+s110,HK,lihkg,1299.HK,2026-12-07 07:20:00+00:00,"[sample] holding AIA Group, target 79.35",110.0,,,user237,,-0.2844562989739633,down,none,[79.35],en
+s111,HK,lihkg,1299.HK,2026-12-09 12:54:00+00:00,"[sample] bearish on AIA Group, expect pullback",199.0,,,user277,,-0.12145785581255318,neutral,long,[],en
+s112,HK,lihkg,1299.HK,2026-12-07 04:53:00+00:00,"[sample] holding AIA Group, target n/a",56.0,,,user385,,-0.6117919555308902,down,none,[],en
+s113,HK,lihkg,1299.HK,2026-12-06 07:18:00+00:00,[sample] bullish on AIA Group,38.0,,,user285,,-0.5580193575998793,down,none,[],en
+s114,HK,lihkg,1299.HK,2026-12-11 06:35:00+00:00,[sample] AIA Group looks range-bound,39.0,,,user361,,-0.23134064419228523,down,none,[77.86],en
+s115,HK,lihkg,1299.HK,2026-12-02 00:59:00+00:00,"[sample] bearish on AIA Group, expect pullback",1.0,,,user344,,0.2000764819433542,up,none,[],en
+s116,HK,aastocks_forum,1299.HK,2026-12-10 19:32:00+00:00,"[sample] holding AIA Group, target n/a",134.0,,1884.0,user383,,-0.5408609923533653,down,none,[],en
+s117,HK,aastocks_forum,1299.HK,2026-12-08 22:37:00+00:00,"[sample] bearish on AIA Group, expect pullback",184.0,,2395.0,user187,,0.17195378124506353,neutral,none,[],en
+s118,HK,aastocks_forum,1299.HK,2026-12-11 06:23:00+00:00,[sample] bullish on AIA Group,150.0,,3359.0,user5,,0.08624804951616595,neutral,none,[79.81],en
+s119,HK,aastocks_forum,1299.HK,2026-12-05 18:35:00+00:00,"[sample] bearish on AIA Group, expect pullback",175.0,,3262.0,user195,,-0.010210889908111408,neutral,none,[],en
+s120,HK,aastocks_forum,1299.HK,2026-12-09 16:40:00+00:00,"[sample] holding AIA Group, target n/a",72.0,,179.0,user379,,0.18898278776176095,neutral,long,[],en
+s121,HK,aastocks_forum,1299.HK,2026-12-04 07:10:00+00:00,[sample] bullish on AIA Group,85.0,,3211.0,user140,,0.15393291736548995,neutral,none,[],en
+s122,HK,aastocks_forum,1299.HK,2026-12-11 21:03:00+00:00,[sample] bullish on AIA Group,37.0,,2289.0,user286,,0.02923971152914971,neutral,none,[],en
+s123,HK,aastocks_forum,1299.HK,2026-12-02 00:11:00+00:00,"[sample] holding AIA Group, target n/a",195.0,,3698.0,user137,,-0.20591975412406752,down,long,[],en
+s124,HK,aastocks_forum,1299.HK,2026-12-07 01:33:00+00:00,[sample] shorting AIA Group below 81.73,81.0,,4144.0,user281,,0.6286394505672043,up,long,[81.73],en
+s125,HK,aastocks_forum,1299.HK,2026-12-02 17:46:00+00:00,"[sample] holding AIA Group, target n/a",20.0,,2616.0,user284,,0.2900420837842715,up,none,[],en
+s126,HK,lihkg,3690.HK,2026-12-02 16:26:00+00:00,"[sample] holding Meituan, target n/a",193.0,,,user355,,0.7304067803816032,up,none,[],en
+s127,HK,lihkg,3690.HK,2026-12-04 12:47:00+00:00,[sample] shorting Meituan below n/a,147.0,,,user390,,0.6821414768511278,up,none,[],en
+s128,HK,lihkg,3690.HK,2026-12-04 01:47:00+00:00,[sample] bullish on Meituan,73.0,,,user18,,0.633606303288683,up,none,[137.8],en
+s129,HK,lihkg,3690.HK,2026-12-08 15:16:00+00:00,"[sample] bearish on Meituan, expect pullback",173.0,,,user209,,-0.7293552981537891,down,none,[133.98],en
+s130,HK,lihkg,3690.HK,2026-12-11 08:31:00+00:00,[sample] shorting Meituan below 136.77,166.0,,,user221,,-1.0,down,none,[136.77],en
+s131,HK,lihkg,3690.HK,2026-12-10 08:57:00+00:00,"[sample] holding Meituan, target 138.18",137.0,,,user326,,-0.3974359954815233,down,short,[138.18],en
+s132,HK,lihkg,3690.HK,2026-12-02 19:55:00+00:00,[sample] bullish on Meituan,28.0,,,user127,,-0.1577153236114392,neutral,none,[],en
+s133,HK,lihkg,3690.HK,2026-12-07 15:02:00+00:00,[sample] shorting Meituan below n/a,86.0,,,user288,,0.1321692341890005,neutral,none,[],en
+s134,HK,lihkg,3690.HK,2026-12-09 18:48:00+00:00,[sample] bullish on Meituan,71.0,,,user357,,-0.39853257592483987,down,short,[],en
+s135,HK,lihkg,3690.HK,2026-12-02 01:53:00+00:00,"[sample] holding Meituan, target n/a",169.0,,,user245,,-0.44831629243273907,down,long,[],en
+s136,HK,lihkg,3690.HK,2026-12-03 08:25:00+00:00,[sample] bullish on Meituan,52.0,,,user140,,-0.49201190135190925,down,none,[],en
+s137,HK,lihkg,3690.HK,2026-12-03 18:53:00+00:00,"[sample] bearish on Meituan, expect pullback",37.0,,,user205,,-0.10474466398113895,neutral,none,[],en
+s138,HK,aastocks_forum,3690.HK,2026-12-11 19:19:00+00:00,[sample] shorting Meituan below n/a,22.0,,119.0,user87,,0.809025420526419,up,long,[],en
+s139,HK,aastocks_forum,3690.HK,2026-12-10 22:53:00+00:00,[sample] Meituan looks range-bound,118.0,,4764.0,user124,,0.353592011637013,up,none,[],en
+s140,HK,aastocks_forum,3690.HK,2026-12-11 01:48:00+00:00,[sample] Meituan looks range-bound,172.0,,1555.0,user315,,-0.35657225052288394,down,none,[134.45],en
+s141,HK,aastocks_forum,3690.HK,2026-12-06 06:05:00+00:00,[sample] shorting Meituan below n/a,167.0,,1165.0,user346,,0.35133409247253944,up,none,[],en
+s142,HK,aastocks_forum,3690.HK,2026-12-06 02:55:00+00:00,[sample] Meituan looks range-bound,16.0,,3845.0,user290,,0.1439105041594439,neutral,none,[],en
+s143,HK,aastocks_forum,3690.HK,2026-12-08 22:27:00+00:00,"[sample] bearish on Meituan, expect pullback",183.0,,2335.0,user58,,-0.07001532297688466,neutral,none,[138.08],en
+s144,HK,aastocks_forum,3690.HK,2026-12-06 12:29:00+00:00,[sample] bullish on Meituan,3.0,,3052.0,user80,,0.3677234068025286,up,none,[],en
+s145,HK,aastocks_forum,3690.HK,2026-12-05 19:40:00+00:00,[sample] bullish on Meituan,129.0,,3464.0,user396,,-0.5344605934546461,down,none,[],en
+s146,HK,aastocks_forum,3690.HK,2026-12-10 03:58:00+00:00,"[sample] holding Meituan, target 134.87",9.0,,3159.0,user212,,1.0,up,none,[134.87],en
+s147,HK,aastocks_forum,3690.HK,2026-12-02 06:20:00+00:00,"[sample] holding Meituan, target n/a",173.0,,1166.0,user96,,-0.14305659093326936,neutral,none,[],en
+s148,HK,aastocks_forum,3690.HK,2026-12-04 17:31:00+00:00,[sample] shorting Meituan below n/a,106.0,,2166.0,user45,,1.0,up,long,[],en
+s149,HK,aastocks_forum,3690.HK,2026-12-04 03:20:00+00:00,[sample] shorting Meituan below 125.23,156.0,,3719.0,user65,,-1.0,down,none,[125.23],en
+s150,KR,naver_finance_board,005930.KS,2026-12-05 06:42:00+00:00,[sample] Samsung Electronics looks range-bound,49.0,,1860.0,user293,,-0.2281772491541815,down,none,[],en
+s151,KR,naver_finance_board,005930.KS,2026-12-05 04:37:00+00:00,[sample] bullish on Samsung Electronics,152.0,,1468.0,user286,,-0.045761533428604964,neutral,long,[149654.84],en
+s152,KR,naver_finance_board,005930.KS,2026-12-05 03:27:00+00:00,[sample] bullish on Samsung Electronics,17.0,,933.0,user330,,-0.15946345066476741,neutral,none,[],en
+s153,KR,naver_finance_board,005930.KS,2026-12-08 21:58:00+00:00,[sample] bullish on Samsung Electronics,156.0,,2667.0,user217,,-0.28536086615556133,down,none,[150694.77],en
+s154,KR,naver_finance_board,005930.KS,2026-12-10 12:35:00+00:00,[sample] bullish on Samsung Electronics,163.0,,2030.0,user189,,-0.07779654624285721,neutral,long,[],en
+s155,KR,naver_finance_board,005930.KS,2026-12-10 20:06:00+00:00,"[sample] holding Samsung Electronics, target n/a",0.0,,1054.0,user256,,0.35937479966798946,up,none,[],en
+s156,KR,naver_finance_board,005930.KS,2026-12-04 22:37:00+00:00,[sample] bullish on Samsung Electronics,10.0,,3085.0,user182,,-0.24710565478991192,down,none,[],en
+s157,KR,naver_finance_board,005930.KS,2026-12-08 05:51:00+00:00,[sample] bullish on Samsung Electronics,35.0,,2528.0,user235,,0.08517512996235717,neutral,none,[],en
+s158,KR,naver_finance_board,005930.KS,2026-12-04 14:49:00+00:00,"[sample] holding Samsung Electronics, target n/a",166.0,,103.0,user174,,1.0,up,none,[],en
+s159,KR,naver_finance_board,005930.KS,2026-12-05 18:59:00+00:00,[sample] shorting Samsung Electronics below n/a,80.0,,71.0,user134,,-0.25617510851945263,down,long,[],en
+s160,KR,naver_finance_board,005930.KS,2026-12-07 14:50:00+00:00,[sample] bullish on Samsung Electronics,20.0,,779.0,user226,,-1.0,down,none,[158902.07],en
+s161,KR,naver_finance_board,005930.KS,2026-12-04 19:13:00+00:00,"[sample] holding Samsung Electronics, target n/a",182.0,,990.0,user137,,0.4009462600547368,up,long,[],en
+s162,KR,naver_finance_board,005930.KS,2026-12-03 09:36:00+00:00,[sample] bullish on Samsung Electronics,197.0,,2746.0,user262,,0.30148451898280354,up,long,[],en
+s163,KR,naver_finance_board,005930.KS,2026-12-09 14:06:00+00:00,[sample] bullish on Samsung Electronics,168.0,,2528.0,user51,,-0.2951718672733228,down,long,[157631.77],en
+s164,KR,naver_finance_board,005930.KS,2026-12-10 16:07:00+00:00,"[sample] holding Samsung Electronics, target n/a",72.0,,1297.0,user152,,-0.4737040811194629,down,long,[],en
+s165,KR,naver_finance_board,005930.KS,2026-12-05 21:45:00+00:00,[sample] Samsung Electronics looks range-bound,48.0,,3809.0,user375,,0.35065878910286397,up,none,[],en
+s166,KR,telegram_public,005930.KS,2026-12-09 21:58:00+00:00,"[sample] holding Samsung Electronics, target n/a",,20.0,533.0,user388,7536.0,-1.0,down,long,[],en
+s167,KR,telegram_public,005930.KS,2026-12-04 20:39:00+00:00,"[sample] bearish on Samsung Electronics, expect pullback",,23.0,4112.0,user223,77708.0,0.14979606722531838,neutral,none,[],en
+s168,KR,telegram_public,005930.KS,2026-12-03 16:49:00+00:00,[sample] bullish on Samsung Electronics,,19.0,3222.0,user79,42560.0,-0.45916887387052313,down,none,[],en
+s169,KR,telegram_public,005930.KS,2026-12-10 12:21:00+00:00,"[sample] bearish on Samsung Electronics, expect pullback",,28.0,1304.0,user201,3407.0,0.5070144238003547,up,none,[],en
+s170,KR,telegram_public,005930.KS,2026-12-03 01:57:00+00:00,[sample] shorting Samsung Electronics below n/a,,9.0,113.0,user173,83396.0,-0.09997006899413192,neutral,long,[],en
+s171,KR,telegram_public,005930.KS,2026-12-03 23:26:00+00:00,[sample] bullish on Samsung Electronics,,6.0,2288.0,user294,74560.0,0.21432560784163762,up,none,[165112.72],en
+s172,KR,telegram_public,005930.KS,2026-12-06 00:57:00+00:00,[sample] Samsung Electronics looks range-bound,,6.0,2976.0,user55,61027.0,-0.10448789866650696,neutral,short,[154220.64],en
+s173,KR,telegram_public,005930.KS,2026-12-04 13:46:00+00:00,[sample] shorting Samsung Electronics below n/a,,13.0,1350.0,user205,31421.0,-1.0,down,short,[],en
+s174,KR,telegram_public,005930.KS,2026-12-05 07:31:00+00:00,[sample] shorting Samsung Electronics below n/a,,7.0,4036.0,user284,47563.0,-0.2919500367445017,down,none,[],en
+s175,KR,telegram_public,005930.KS,2026-12-08 18:48:00+00:00,[sample] bullish on Samsung Electronics,,15.0,955.0,user371,31721.0,0.27395554074789275,up,none,[],en
+s176,KR,naver_finance_board,000660.KS,2026-12-09 09:17:00+00:00,[sample] shorting SK Hynix below n/a,75.0,,833.0,user39,,1.0,up,long,[],en
+s177,KR,naver_finance_board,000660.KS,2026-12-05 00:33:00+00:00,[sample] SK Hynix looks range-bound,172.0,,384.0,user310,,0.1691223872184721,neutral,none,[],en
+s178,KR,naver_finance_board,000660.KS,2026-12-07 06:54:00+00:00,[sample] SK Hynix looks range-bound,113.0,,3622.0,user108,,-0.6885031488693635,down,none,[518243.41],en
+s179,KR,naver_finance_board,000660.KS,2026-12-09 17:19:00+00:00,[sample] bullish on SK Hynix,193.0,,3946.0,user124,,0.3268308437715359,up,long,[],en
+s180,KR,naver_finance_board,000660.KS,2026-12-06 21:27:00+00:00,[sample] shorting SK Hynix below n/a,3.0,,3287.0,user134,,0.44677851067916075,up,none,[],en
+s181,KR,naver_finance_board,000660.KS,2026-12-07 00:14:00+00:00,"[sample] holding SK Hynix, target n/a",16.0,,4406.0,user151,,0.27996910256782304,up,none,[],en
+s182,KR,naver_finance_board,000660.KS,2026-12-06 21:51:00+00:00,[sample] shorting SK Hynix below 508782.72,184.0,,2899.0,user163,,-0.3682746427814541,down,none,[508782.72],en
+s183,KR,naver_finance_board,000660.KS,2026-12-10 04:45:00+00:00,[sample] shorting SK Hynix below n/a,51.0,,730.0,user334,,0.5874904471686359,up,none,[],en
+s184,KR,naver_finance_board,000660.KS,2026-12-03 14:12:00+00:00,[sample] shorting SK Hynix below 536970.3,15.0,,425.0,user106,,0.518385393520502,up,short,[536970.3],en
+s185,KR,naver_finance_board,000660.KS,2026-12-10 18:54:00+00:00,"[sample] holding SK Hynix, target n/a",32.0,,794.0,user196,,-0.6388712128271969,down,none,[],en
+s186,KR,naver_finance_board,000660.KS,2026-12-08 05:58:00+00:00,[sample] shorting SK Hynix below 512387.27,177.0,,1504.0,user360,,-0.6136508280862222,down,long,[512387.27],en
+s187,KR,naver_finance_board,000660.KS,2026-12-03 07:44:00+00:00,[sample] SK Hynix looks range-bound,192.0,,3790.0,user274,,-0.2361599076566742,down,long,[],en
+s188,KR,telegram_public,000660.KS,2026-12-02 16:12:00+00:00,[sample] shorting SK Hynix below 502248.75,,23.0,1757.0,user338,16949.0,-0.10864244705671386,neutral,none,[502248.75],en
+s189,KR,telegram_public,000660.KS,2026-12-11 22:01:00+00:00,"[sample] bearish on SK Hynix, expect pullback",,8.0,1094.0,user156,60096.0,0.14171125727462935,neutral,none,[],en
+s190,KR,telegram_public,000660.KS,2026-12-08 17:36:00+00:00,"[sample] holding SK Hynix, target n/a",,13.0,4535.0,user206,26713.0,0.5598826741261487,up,none,[],en
+s191,KR,telegram_public,000660.KS,2026-12-11 16:17:00+00:00,"[sample] holding SK Hynix, target n/a",,23.0,2750.0,user44,76605.0,0.5060194876973027,up,none,[],en
+s192,KR,telegram_public,000660.KS,2026-12-07 00:15:00+00:00,[sample] SK Hynix looks range-bound,,29.0,4951.0,user39,7549.0,-0.22168724619515787,down,none,[],en
+s193,KR,telegram_public,000660.KS,2026-12-06 19:17:00+00:00,"[sample] bearish on SK Hynix, expect pullback",,1.0,3364.0,user296,58998.0,0.05121985786457719,neutral,none,[513502.63],en
+s194,KR,telegram_public,000660.KS,2026-12-05 07:51:00+00:00,[sample] SK Hynix looks range-bound,,16.0,153.0,user396,47616.0,0.5642445182608923,up,none,[],en
+s195,KR,telegram_public,000660.KS,2026-12-03 15:47:00+00:00,"[sample] holding SK Hynix, target n/a",,19.0,1641.0,user376,21397.0,0.07168832325064103,neutral,none,[],en
+s196,KR,telegram_public,000660.KS,2026-12-07 00:55:00+00:00,"[sample] holding SK Hynix, target n/a",,10.0,2483.0,user11,74060.0,-0.6639588453072928,down,none,[],en
+s197,KR,telegram_public,000660.KS,2026-12-08 22:14:00+00:00,[sample] SK Hynix looks range-bound,,3.0,3598.0,user190,9438.0,0.502975645287091,up,long,[],en
+s198,KR,telegram_public,000660.KS,2026-12-10 13:03:00+00:00,[sample] shorting SK Hynix below 479399.76,,17.0,4917.0,user18,63560.0,0.808623902658999,up,none,[479399.76],en
+s199,KR,telegram_public,000660.KS,2026-12-11 15:05:00+00:00,"[sample] bearish on SK Hynix, expect pullback",,29.0,3958.0,user174,68914.0,0.3451277806388367,up,none,[],en
+s200,KR,telegram_public,000660.KS,2026-12-06 04:45:00+00:00,"[sample] holding SK Hynix, target n/a",,16.0,924.0,user255,38814.0,-0.39772808336720755,down,none,[],en
+s201,KR,telegram_public,000660.KS,2026-12-02 15:12:00+00:00,"[sample] bearish on SK Hynix, expect pullback",,18.0,4421.0,user180,88685.0,-0.0043603376065161695,neutral,none,[],en
+s202,KR,telegram_public,000660.KS,2026-12-09 08:23:00+00:00,[sample] SK Hynix looks range-bound,,26.0,676.0,user117,11891.0,-0.24952267302935774,down,none,[],en
+s203,KR,telegram_public,000660.KS,2026-12-09 04:17:00+00:00,"[sample] bearish on SK Hynix, expect pullback",,28.0,4490.0,user350,234.0,-0.676423625239979,down,short,[],en
+s204,KR,telegram_public,000660.KS,2026-12-07 00:11:00+00:00,[sample] SK Hynix looks range-bound,,20.0,3430.0,user214,52579.0,0.5110312465327835,up,none,[],en
+s205,KR,telegram_public,000660.KS,2026-12-11 16:35:00+00:00,[sample] bullish on SK Hynix,,28.0,2665.0,user136,60316.0,0.6248310178299374,up,none,[],en
+s206,KR,telegram_public,000660.KS,2026-12-06 14:37:00+00:00,[sample] bullish on SK Hynix,,5.0,1192.0,user42,74082.0,0.25930758579803825,up,none,[517413.45],en
+s207,KR,telegram_public,000660.KS,2026-12-10 09:39:00+00:00,[sample] bullish on SK Hynix,,18.0,1602.0,user213,75587.0,-0.24546837381893596,down,none,[],en
+s208,KR,naver_finance_board,035420.KS,2026-12-11 12:59:00+00:00,"[sample] bearish on NAVER, expect pullback",161.0,,1115.0,user138,,-0.029812703798552265,neutral,long,[192219.77],en
+s209,KR,naver_finance_board,035420.KS,2026-12-04 16:07:00+00:00,"[sample] holding NAVER, target n/a",100.0,,3137.0,user380,,-0.6113056396237658,down,long,[],en
+s210,KR,naver_finance_board,035420.KS,2026-12-11 21:51:00+00:00,"[sample] bearish on NAVER, expect pullback",132.0,,406.0,user208,,0.2612584591783092,up,none,[198505.55],en
+s211,KR,naver_finance_board,035420.KS,2026-12-02 18:02:00+00:00,"[sample] bearish on NAVER, expect pullback",70.0,,4397.0,user208,,-0.10081064911214235,neutral,none,[180145.74],en
+s212,KR,naver_finance_board,035420.KS,2026-12-04 12:13:00+00:00,[sample] NAVER looks range-bound,4.0,,1399.0,user155,,0.3569088297308215,up,short,[],en
+s213,KR,naver_finance_board,035420.KS,2026-12-10 13:54:00+00:00,"[sample] holding NAVER, target n/a",124.0,,4781.0,user241,,-0.2230452267559434,down,none,[],en
+s214,KR,naver_finance_board,035420.KS,2026-12-02 02:25:00+00:00,"[sample] holding NAVER, target n/a",70.0,,1124.0,user79,,-0.18011624249933728,neutral,long,[],en
+s215,KR,naver_finance_board,035420.KS,2026-12-08 19:15:00+00:00,[sample] bullish on NAVER,64.0,,3728.0,user393,,-0.6222059379546611,down,none,[201897.38],en
+s216,KR,naver_finance_board,035420.KS,2026-12-02 22:07:00+00:00,"[sample] bearish on NAVER, expect pullback",182.0,,2338.0,user107,,-0.7244148863572252,down,none,[],en
+s217,KR,naver_finance_board,035420.KS,2026-12-03 06:05:00+00:00,"[sample] holding NAVER, target 184704.33",198.0,,457.0,user370,,-0.02786864694427268,neutral,none,[184704.33],en
+s218,KR,naver_finance_board,035420.KS,2026-12-10 05:50:00+00:00,[sample] bullish on NAVER,44.0,,4196.0,user70,,0.6852348237031638,up,long,[185516.97],en
+s219,KR,naver_finance_board,035420.KS,2026-12-11 00:10:00+00:00,[sample] NAVER looks range-bound,105.0,,3803.0,user83,,0.030360631576215366,neutral,none,[189958.73],en
+s220,KR,naver_finance_board,035420.KS,2026-12-11 08:45:00+00:00,"[sample] holding NAVER, target n/a",122.0,,1545.0,user248,,0.666677898335548,up,long,[],en
+s221,KR,naver_finance_board,035420.KS,2026-12-10 09:31:00+00:00,[sample] shorting NAVER below 184107.23,63.0,,222.0,user174,,-0.6389181635229807,down,long,[184107.23],en
+s222,KR,naver_finance_board,035420.KS,2026-12-04 14:03:00+00:00,"[sample] holding NAVER, target 188049.96",137.0,,4727.0,user98,,0.312194628651895,up,none,[188049.96],en
+s223,KR,naver_finance_board,035420.KS,2026-12-04 05:03:00+00:00,[sample] bullish on NAVER,168.0,,79.0,user352,,-0.29955092732025784,down,none,[],en
+s224,KR,naver_finance_board,035420.KS,2026-12-09 21:32:00+00:00,"[sample] holding NAVER, target 177758.58",149.0,,1828.0,user193,,-0.3082457503038579,down,long,[177758.58],en
+s225,KR,naver_finance_board,035420.KS,2026-12-11 17:24:00+00:00,"[sample] bearish on NAVER, expect pullback",111.0,,2725.0,user91,,-0.5395658956487157,down,none,[],en
+s226,KR,naver_finance_board,035420.KS,2026-12-09 22:56:00+00:00,[sample] NAVER looks range-bound,61.0,,1937.0,user148,,0.36222723883272506,up,none,[],en
+s227,KR,naver_finance_board,035420.KS,2026-12-05 17:29:00+00:00,"[sample] holding NAVER, target n/a",88.0,,1204.0,user303,,-0.7032690333116519,down,none,[],en
+s228,KR,naver_finance_board,035420.KS,2026-12-05 20:41:00+00:00,[sample] shorting NAVER below 201377.14,117.0,,3660.0,user169,,0.06920586669516329,neutral,long,[201377.14],en
+s229,KR,naver_finance_board,035420.KS,2026-12-02 09:03:00+00:00,[sample] NAVER looks range-bound,171.0,,1371.0,user277,,0.26784957465118314,up,none,[],en
+s230,KR,naver_finance_board,035420.KS,2026-12-09 21:11:00+00:00,[sample] bullish on NAVER,100.0,,1082.0,user207,,0.3105322922864474,up,none,[],en
+s231,KR,telegram_public,035420.KS,2026-12-05 14:24:00+00:00,[sample] bullish on NAVER,,29.0,3371.0,user252,27508.0,0.3705021797674078,up,none,[],en
+s232,KR,telegram_public,035420.KS,2026-12-11 06:00:00+00:00,[sample] bullish on NAVER,,25.0,1914.0,user33,8950.0,0.49354887069202363,up,short,[],en
+s233,KR,telegram_public,035420.KS,2026-12-06 17:59:00+00:00,[sample] shorting NAVER below n/a,,21.0,392.0,user192,16021.0,-0.09876756957522813,neutral,long,[],en
+s234,KR,telegram_public,035420.KS,2026-12-07 07:04:00+00:00,[sample] shorting NAVER below n/a,,23.0,286.0,user295,75248.0,0.19228693609005962,neutral,none,[],en
+s235,KR,telegram_public,035420.KS,2026-12-09 15:37:00+00:00,[sample] NAVER looks range-bound,,1.0,117.0,user252,22792.0,-0.6334604986552002,down,none,[],en
+s236,KR,telegram_public,035420.KS,2026-12-08 04:17:00+00:00,"[sample] bearish on NAVER, expect pullback",,23.0,1028.0,user34,53792.0,0.6047211799682144,up,long,[],en
+s237,KR,telegram_public,035420.KS,2026-12-02 22:27:00+00:00,"[sample] bearish on NAVER, expect pullback",,10.0,201.0,user368,48203.0,0.24917493424386372,up,none,[],en
+s238,KR,telegram_public,035420.KS,2026-12-08 21:45:00+00:00,[sample] shorting NAVER below n/a,,5.0,4257.0,user108,39544.0,0.5475148432061077,up,none,[],en
+s239,KR,telegram_public,035420.KS,2026-12-11 06:35:00+00:00,[sample] shorting NAVER below 193712.68,,6.0,699.0,user72,37520.0,0.18601212060118336,neutral,none,[193712.68],en
+s240,KR,telegram_public,035420.KS,2026-12-09 19:39:00+00:00,"[sample] bearish on NAVER, expect pullback",,27.0,1149.0,user69,79639.0,-0.45485580251704855,down,none,[],en
+s241,KR,telegram_public,035420.KS,2026-12-03 01:20:00+00:00,[sample] shorting NAVER below 201241.0,,26.0,3017.0,user16,66680.0,0.5320573079597926,up,none,[201241.0],en
+s242,KR,telegram_public,035420.KS,2026-12-09 10:10:00+00:00,"[sample] bearish on NAVER, expect pullback",,15.0,2112.0,user181,79895.0,0.08383901773748757,neutral,short,[],en
+s243,KR,telegram_public,035420.KS,2026-12-09 03:04:00+00:00,[sample] bullish on NAVER,,12.0,3602.0,user259,89408.0,0.47863608263988167,up,none,[188634.65],en
+s244,KR,telegram_public,035420.KS,2026-12-05 04:28:00+00:00,"[sample] bearish on NAVER, expect pullback",,28.0,2938.0,user9,76954.0,0.06811256224334615,neutral,none,[196581.81],en
+s245,KR,telegram_public,035420.KS,2026-12-02 14:54:00+00:00,[sample] bullish on NAVER,,18.0,2037.0,user107,22949.0,0.8771006096327019,up,none,[191116.71],en
+s246,KR,telegram_public,035420.KS,2026-12-05 22:13:00+00:00,[sample] shorting NAVER below 193276.46,,19.0,4310.0,user236,56009.0,-0.38763156506610524,down,short,[193276.46],en
+s247,KR,telegram_public,035420.KS,2026-12-07 03:46:00+00:00,"[sample] holding NAVER, target n/a",,22.0,2394.0,user102,52692.0,-0.43469187422764477,down,none,[],en
+s248,KR,telegram_public,035420.KS,2026-12-08 04:18:00+00:00,[sample] shorting NAVER below n/a,,24.0,220.0,user266,48527.0,0.9416938927085937,up,none,[],en
+s249,KR,telegram_public,035420.KS,2026-12-11 21:01:00+00:00,"[sample] holding NAVER, target n/a",,18.0,1144.0,user303,8199.0,-0.27661624218705094,down,none,[],en
+s250,KR,telegram_public,035420.KS,2026-12-10 12:59:00+00:00,"[sample] holding NAVER, target n/a",,18.0,3478.0,user282,14613.0,0.29565458135641115,up,none,[],en
+s251,KR,telegram_public,035420.KS,2026-12-08 20:55:00+00:00,[sample] bullish on NAVER,,23.0,1917.0,user172,59375.0,0.6414669042643025,up,none,[192231.43],en
+s252,KR,telegram_public,035420.KS,2026-12-04 21:11:00+00:00,"[sample] bearish on NAVER, expect pullback",,29.0,2966.0,user219,37360.0,-0.8156023473600299,down,none,[],en
+s253,KR,telegram_public,035420.KS,2026-12-07 12:07:00+00:00,"[sample] holding NAVER, target n/a",,17.0,2918.0,user231,50951.0,-0.5638191765867699,down,long,[],en
+s254,KR,naver_finance_board,005380.KS,2026-12-03 05:05:00+00:00,[sample] bullish on Hyundai Motor,180.0,,2742.0,user22,,0.4039226232800442,up,none,[496727.58],en
+s255,KR,naver_finance_board,005380.KS,2026-12-03 13:05:00+00:00,[sample] bullish on Hyundai Motor,75.0,,1231.0,user94,,-0.1433566175981848,neutral,none,[480234.49],en
+s256,KR,naver_finance_board,005380.KS,2026-12-02 07:26:00+00:00,[sample] Hyundai Motor looks range-bound,107.0,,4564.0,user364,,0.12623641998150958,neutral,none,[],en
+s257,KR,naver_finance_board,005380.KS,2026-12-09 15:50:00+00:00,"[sample] bearish on Hyundai Motor, expect pullback",132.0,,2687.0,user75,,-0.1678952249506887,neutral,none,[512585.07],en
+s258,KR,naver_finance_board,005380.KS,2026-12-09 01:44:00+00:00,[sample] shorting Hyundai Motor below n/a,36.0,,4242.0,user398,,-0.12261850103950854,neutral,none,[],en
+s259,KR,naver_finance_board,005380.KS,2026-12-03 18:15:00+00:00,"[sample] holding Hyundai Motor, target n/a",92.0,,98.0,user394,,1.0,up,none,[],en
+s260,KR,naver_finance_board,005380.KS,2026-12-05 07:00:00+00:00,[sample] bullish on Hyundai Motor,110.0,,2318.0,user201,,-0.8052019324530817,down,none,[480480.89],en
+s261,KR,naver_finance_board,005380.KS,2026-12-02 01:25:00+00:00,"[sample] holding Hyundai Motor, target n/a",103.0,,2376.0,user159,,0.1496175119460063,neutral,none,[],en
+s262,KR,naver_finance_board,005380.KS,2026-12-06 14:48:00+00:00,"[sample] holding Hyundai Motor, target 455929.09",147.0,,936.0,user275,,0.5730289564500888,up,short,[455929.09],en
+s263,KR,naver_finance_board,005380.KS,2026-12-10 07:19:00+00:00,"[sample] bearish on Hyundai Motor, expect pullback",115.0,,1007.0,user189,,-0.025300888552292698,neutral,long,[],en
+s264,KR,naver_finance_board,005380.KS,2026-12-04 00:36:00+00:00,[sample] Hyundai Motor looks range-bound,198.0,,3518.0,user296,,0.7972432869054479,up,none,[],en
+s265,KR,naver_finance_board,005380.KS,2026-12-10 11:23:00+00:00,[sample] Hyundai Motor looks range-bound,95.0,,210.0,user366,,0.2701994715053801,up,none,[],en
+s266,KR,naver_finance_board,005380.KS,2026-12-05 12:42:00+00:00,"[sample] bearish on Hyundai Motor, expect pullback",123.0,,4448.0,user325,,-0.1103441886651129,neutral,none,[],en
+s267,KR,naver_finance_board,005380.KS,2026-12-04 02:13:00+00:00,"[sample] holding Hyundai Motor, target n/a",167.0,,4544.0,user182,,-1.0,down,none,[],en
+s268,KR,naver_finance_board,005380.KS,2026-12-10 06:15:00+00:00,[sample] Hyundai Motor looks range-bound,89.0,,2227.0,user293,,-1.0,down,long,[],en
+s269,KR,naver_finance_board,005380.KS,2026-12-08 13:11:00+00:00,"[sample] holding Hyundai Motor, target 474038.2",172.0,,1187.0,user387,,0.2107100610202479,up,none,[474038.2],en
+s270,KR,naver_finance_board,005380.KS,2026-12-04 23:21:00+00:00,"[sample] holding Hyundai Motor, target n/a",62.0,,3329.0,user137,,-0.27432241870083435,down,short,[],en
+s271,KR,naver_finance_board,005380.KS,2026-12-05 22:17:00+00:00,"[sample] bearish on Hyundai Motor, expect pullback",191.0,,3475.0,user43,,-0.7247365246945777,down,long,[],en
+s272,KR,naver_finance_board,005380.KS,2026-12-06 02:13:00+00:00,"[sample] bearish on Hyundai Motor, expect pullback",100.0,,2664.0,user117,,0.5933945895161147,up,none,[],en
+s273,KR,naver_finance_board,005380.KS,2026-12-07 14:36:00+00:00,"[sample] bearish on Hyundai Motor, expect pullback",9.0,,1743.0,user13,,0.1707858649250876,neutral,none,[],en
+s274,KR,telegram_public,005380.KS,2026-12-02 16:29:00+00:00,[sample] Hyundai Motor looks range-bound,,22.0,893.0,user119,49538.0,0.017946099626927867,neutral,none,[],en
+s275,KR,telegram_public,005380.KS,2026-12-09 22:41:00+00:00,[sample] Hyundai Motor looks range-bound,,11.0,4858.0,user71,24300.0,0.37720006608340195,up,none,[],en
+s276,KR,telegram_public,005380.KS,2026-12-02 13:02:00+00:00,"[sample] bearish on Hyundai Motor, expect pullback",,3.0,4889.0,user23,28383.0,0.2346980776149846,up,none,[461363.93],en
+s277,KR,telegram_public,005380.KS,2026-12-10 17:56:00+00:00,"[sample] bearish on Hyundai Motor, expect pullback",,19.0,1722.0,user189,73010.0,-0.756525162593678,down,long,[476234.86],en
+s278,KR,telegram_public,005380.KS,2026-12-10 12:21:00+00:00,[sample] Hyundai Motor looks range-bound,,18.0,4596.0,user10,44926.0,-0.6832836924042502,down,none,[],en
+s279,KR,telegram_public,005380.KS,2026-12-03 22:31:00+00:00,[sample] bullish on Hyundai Motor,,24.0,2893.0,user363,12696.0,-0.17744566453779417,neutral,long,[],en
+s280,KR,telegram_public,005380.KS,2026-12-09 14:15:00+00:00,[sample] bullish on Hyundai Motor,,29.0,3617.0,user352,43051.0,-0.05509046084774415,neutral,none,[516767.16],en
+s281,KR,telegram_public,005380.KS,2026-12-09 23:57:00+00:00,[sample] Hyundai Motor looks range-bound,,12.0,3933.0,user208,57722.0,0.2581288669558688,up,none,[],en
+s282,KR,telegram_public,005380.KS,2026-12-07 06:42:00+00:00,"[sample] holding Hyundai Motor, target 509109.85",,11.0,1086.0,user96,61696.0,-0.31321769001352257,down,long,[509109.85],en
+s283,KR,telegram_public,005380.KS,2026-12-06 05:18:00+00:00,[sample] Hyundai Motor looks range-bound,,0.0,896.0,user221,14369.0,0.3701418299097173,up,short,[],en
+s284,KR,telegram_public,005380.KS,2026-12-03 10:24:00+00:00,[sample] Hyundai Motor looks range-bound,,23.0,3752.0,user24,54330.0,-0.36816187068897643,down,none,[],en
+s285,KR,telegram_public,005380.KS,2026-12-04 19:45:00+00:00,"[sample] bearish on Hyundai Motor, expect pullback",,2.0,1188.0,user265,11209.0,-1.0,down,none,[],en
+s286,KR,telegram_public,005380.KS,2026-12-03 19:54:00+00:00,[sample] bullish on Hyundai Motor,,22.0,966.0,user116,20472.0,0.0720684009378139,neutral,long,[],en
+s287,KR,telegram_public,005380.KS,2026-12-05 22:30:00+00:00,[sample] shorting Hyundai Motor below 510143.1,,17.0,4852.0,user336,58505.0,-0.606105467507526,down,short,[510143.1],en
+s288,KR,telegram_public,005380.KS,2026-12-11 12:31:00+00:00,[sample] Hyundai Motor looks range-bound,,24.0,4293.0,user49,63517.0,-0.3857519546009293,down,none,[485139.27],en
+s289,KR,telegram_public,005380.KS,2026-12-10 05:17:00+00:00,[sample] bullish on Hyundai Motor,,10.0,1606.0,user207,89393.0,-0.03580755993312128,neutral,none,[478881.84],en
+s290,KR,telegram_public,005380.KS,2026-12-07 10:39:00+00:00,[sample] bullish on Hyundai Motor,,2.0,4910.0,user357,86501.0,0.33373348276701936,up,none,[],en
+s291,KR,telegram_public,005380.KS,2026-12-06 23:25:00+00:00,[sample] shorting Hyundai Motor below n/a,,17.0,3283.0,user351,30833.0,0.2285625894761514,up,short,[],en
+s292,KR,telegram_public,005380.KS,2026-12-04 02:01:00+00:00,[sample] Hyundai Motor looks range-bound,,4.0,2972.0,user329,47852.0,-0.5226261924795389,down,none,[478403.68],en
+s293,KR,telegram_public,005380.KS,2026-12-05 07:23:00+00:00,[sample] shorting Hyundai Motor below n/a,,4.0,704.0,user111,66925.0,0.37204424015310555,up,none,[],en
+s294,KR,telegram_public,005380.KS,2026-12-02 11:58:00+00:00,[sample] bullish on Hyundai Motor,,12.0,2214.0,user219,26979.0,-0.4423387402707847,down,none,[507463.32],en
+s295,KR,telegram_public,005380.KS,2026-12-04 09:19:00+00:00,[sample] Hyundai Motor looks range-bound,,21.0,3544.0,user193,30204.0,0.15733171458028417,neutral,none,[],en
+s296,KR,naver_finance_board,035720.KS,2026-12-04 03:47:00+00:00,"[sample] holding Kakao, target n/a",126.0,,799.0,user267,,0.1116034971228149,neutral,none,[],en
+s297,KR,naver_finance_board,035720.KS,2026-12-08 15:10:00+00:00,[sample] shorting Kakao below 87837.99,166.0,,4152.0,user321,,-0.5543334652175127,down,none,[87837.99],en
+s298,KR,naver_finance_board,035720.KS,2026-12-07 07:50:00+00:00,[sample] shorting Kakao below 88740.17,152.0,,3038.0,user90,,-1.0,down,none,[88740.17],en
+s299,KR,naver_finance_board,035720.KS,2026-12-05 06:42:00+00:00,[sample] shorting Kakao below n/a,153.0,,3608.0,user91,,-0.15111552454629257,neutral,none,[],en
+s300,KR,naver_finance_board,035720.KS,2026-12-07 07:07:00+00:00,"[sample] holding Kakao, target 93969.23",21.0,,2146.0,user262,,-0.31291078638965086,down,none,[93969.23],en
+s301,KR,naver_finance_board,035720.KS,2026-12-02 01:17:00+00:00,[sample] shorting Kakao below 90853.19,52.0,,771.0,user21,,-0.520069546849683,down,short,[90853.19],en
+s302,KR,naver_finance_board,035720.KS,2026-12-06 06:17:00+00:00,[sample] bullish on Kakao,87.0,,3314.0,user69,,0.26574619005289535,up,none,[],en
+s303,KR,naver_finance_board,035720.KS,2026-12-10 15:10:00+00:00,"[sample] holding Kakao, target n/a",60.0,,1923.0,user105,,-0.06654317272483774,neutral,none,[],en
+s304,KR,naver_finance_board,035720.KS,2026-12-10 06:37:00+00:00,"[sample] holding Kakao, target n/a",9.0,,4437.0,user341,,0.3665349559386568,up,short,[],en
+s305,KR,naver_finance_board,035720.KS,2026-12-03 11:19:00+00:00,[sample] Kakao looks range-bound,30.0,,2708.0,user237,,0.08293108266963958,neutral,long,[],en
+s306,KR,naver_finance_board,035720.KS,2026-12-04 06:33:00+00:00,[sample] bullish on Kakao,130.0,,1432.0,user336,,-0.022567799333871305,neutral,none,[],en
+s307,KR,naver_finance_board,035720.KS,2026-12-03 14:15:00+00:00,[sample] Kakao looks range-bound,95.0,,462.0,user240,,0.2766094109719672,up,none,[],en
+s308,KR,naver_finance_board,035720.KS,2026-12-07 07:48:00+00:00,[sample] bullish on Kakao,12.0,,1026.0,user81,,0.3050343814302165,up,none,[95481.93],en
+s309,KR,naver_finance_board,035720.KS,2026-12-08 13:33:00+00:00,"[sample] bearish on Kakao, expect pullback",190.0,,3953.0,user221,,-0.31143109067115127,down,short,[],en
+s310,KR,naver_finance_board,035720.KS,2026-12-02 00:53:00+00:00,[sample] Kakao looks range-bound,21.0,,2333.0,user205,,-0.5887448384620027,down,none,[],en
+s311,KR,naver_finance_board,035720.KS,2026-12-11 11:35:00+00:00,[sample] shorting Kakao below n/a,48.0,,4242.0,user124,,0.17895832542654772,neutral,long,[],en
+s312,KR,telegram_public,035720.KS,2026-12-06 01:53:00+00:00,[sample] shorting Kakao below n/a,,4.0,2117.0,user102,53993.0,0.41420018396059777,up,none,[],en
+s313,KR,telegram_public,035720.KS,2026-12-04 03:33:00+00:00,[sample] shorting Kakao below n/a,,26.0,2821.0,user132,86929.0,-0.08098764913020787,neutral,long,[],en
+s314,KR,telegram_public,035720.KS,2026-12-02 09:02:00+00:00,[sample] shorting Kakao below n/a,,25.0,871.0,user34,40875.0,0.7597527444289301,up,none,[],en
+s315,KR,telegram_public,035720.KS,2026-12-09 21:21:00+00:00,[sample] shorting Kakao below n/a,,7.0,144.0,user330,46467.0,-1.0,down,none,[],en
+s316,KR,telegram_public,035720.KS,2026-12-07 19:55:00+00:00,"[sample] bearish on Kakao, expect pullback",,1.0,4339.0,user346,32978.0,0.2844739692087113,up,none,[],en
+s317,KR,telegram_public,035720.KS,2026-12-06 06:17:00+00:00,[sample] Kakao looks range-bound,,4.0,4053.0,user164,41851.0,0.33941250798369665,up,none,[],en
+s318,KR,telegram_public,035720.KS,2026-12-08 10:58:00+00:00,"[sample] holding Kakao, target n/a",,9.0,4236.0,user367,85570.0,-0.6247122920556188,down,short,[],en
+s319,KR,telegram_public,035720.KS,2026-12-02 01:54:00+00:00,[sample] bullish on Kakao,,5.0,2947.0,user205,30134.0,0.6167148783663575,up,none,[88274.54],en
+s320,KR,telegram_public,035720.KS,2026-12-06 12:43:00+00:00,"[sample] holding Kakao, target n/a",,26.0,848.0,user307,22800.0,-0.3113995894530969,down,long,[],en
+s321,KR,telegram_public,035720.KS,2026-12-10 13:25:00+00:00,"[sample] bearish on Kakao, expect pullback",,29.0,3268.0,user339,13225.0,0.49471453110720753,up,none,[],en
+s322,KR,telegram_public,035720.KS,2026-12-02 22:50:00+00:00,[sample] bullish on Kakao,,27.0,3881.0,user82,66486.0,-0.5205743075273358,down,short,[86273.49],en
+s323,KR,telegram_public,035720.KS,2026-12-06 18:34:00+00:00,"[sample] bearish on Kakao, expect pullback",,23.0,4208.0,user26,22060.0,0.020123673948216736,neutral,none,[92204.22],en
+s324,KR,telegram_public,035720.KS,2026-12-06 02:18:00+00:00,"[sample] bearish on Kakao, expect pullback",,21.0,2197.0,user278,37813.0,0.4048712613167736,up,none,[],en
+s325,KR,telegram_public,035720.KS,2026-12-06 00:23:00+00:00,[sample] Kakao looks range-bound,,12.0,2414.0,user101,34454.0,-0.49745071790353246,down,short,[],en
