@@ -1,0 +1,79 @@
+# All tickers, dates windows and Apify actor IDs live here (not in code).
+seed: 42
+price_period: 2y            # yfinance history
+social_days: 10             # default window; overridden by --days
+news:
+  lookback_days: 90         # longer than social so the model has some news history
+  per_ticker: 25
+sentiment:
+  model: gemini-2.0-flash   # Gemini free tier
+  batch_size: 20
+  sleep_seconds: 4          # stay under free-tier rate limits
+model:
+  ridge_alpha: 10.0
+  logistic_C: 1.0
+  min_train_rows: 300
+  max_test_days: 60         # walk-forward test window (most recent days that have sentiment)
+  fallback_test_days: 40    # used only if there is no sentiment coverage at all
+levels:
+  window: 20                # rolling high/low window
+  crowd_agree_pct: 3.0      # crowd level "agrees" if within this % of computed level
+
+# Apify actor IDs are PLACEHOLDERS until you set them (format "username/actor-name").
+# run_input and field_map depend on each actor's schema: check the actor's Input / Output
+# tab on apify.com and edit here. Placeholders in run_input: {name} {ticker} {code} {query}.
+# field_map: canonical field -> key in the actor's output item (dotted paths allowed).
+# Use null for fields the actor does not provide; they are stored as null.
+exchanges:
+  HK:
+    label: Hong Kong (HKEX)
+    timezone: Asia/Hong_Kong
+    close_time: "16:00"
+    currency: HKD
+    tickers:
+      - {ticker: 0700.HK, name: Tencent Holdings, code: "00700", query: "騰訊", aliases: ["tencent", "騰訊", "腾讯", "0700", "00700"]}
+      - {ticker: 9988.HK, name: Alibaba Group, code: "09988", query: "阿里巴巴", aliases: ["alibaba", "阿里", "9988", "09988"]}
+      - {ticker: 0005.HK, name: HSBC Holdings, code: "00005", query: "匯豐", aliases: ["hsbc", "匯豐", "汇丰", "0005", "00005"]}
+      - {ticker: 1299.HK, name: AIA Group, code: "01299", query: "友邦", aliases: ["aia", "友邦", "1299", "01299"]}
+      - {ticker: 3690.HK, name: Meituan, code: "03690", query: "美團", aliases: ["meituan", "美團", "美团", "3690", "03690"]}
+    social:
+      - name: lihkg
+        actor_id: "TODO_SET_LIHKG_ACTOR_ID"
+        scope: ticker
+        max_items: 200
+        run_input: {searchTerms: ["{query}"], maxItems: 200}
+        naive_tz: Asia/Hong_Kong
+        field_map: {text: text, timestamp: createdAt, likes: likeCount, reposts: null, views: null, author: author, followers: null}
+      - name: aastocks_forum
+        actor_id: "TODO_SET_AASTOCKS_ACTOR_ID"
+        scope: ticker
+        max_items: 200
+        run_input: {symbol: "{code}", maxItems: 200}
+        naive_tz: Asia/Hong_Kong
+        field_map: {text: content, timestamp: postedAt, likes: likes, reposts: null, views: views, author: author, followers: null}
+  KR:
+    label: Korea (KRX)
+    timezone: Asia/Seoul
+    close_time: "15:30"
+    currency: KRW
+    tickers:
+      - {ticker: 005930.KS, name: Samsung Electronics, code: "005930", query: "삼성전자", aliases: ["samsung", "삼성전자", "005930"]}
+      - {ticker: 000660.KS, name: SK Hynix, code: "000660", query: "SK하이닉스", aliases: ["hynix", "하이닉스", "000660"]}
+      - {ticker: 035420.KS, name: NAVER, code: "035420", query: "네이버", aliases: ["naver", "네이버", "035420"]}
+      - {ticker: 005380.KS, name: Hyundai Motor, code: "005380", query: "현대차", aliases: ["hyundai motor", "현대차", "현대자동차", "005380"]}
+      - {ticker: 035720.KS, name: Kakao, code: "035720", query: "카카오", aliases: ["kakao", "카카오", "035720"]}
+    social:
+      - name: naver_finance_board
+        actor_id: "TODO_SET_NAVER_FINANCE_ACTOR_ID"
+        scope: ticker
+        max_items: 200
+        run_input: {stockCode: "{code}", maxItems: 200}
+        naive_tz: Asia/Seoul
+        field_map: {text: title, timestamp: date, likes: agree, reposts: null, views: views, author: author, followers: null}
+      - name: telegram_public
+        actor_id: "TODO_SET_TELEGRAM_ACTOR_ID"
+        scope: channel          # scrape channels once, then match posts to tickers by aliases
+        max_items: 500
+        run_input: {channels: ["TODO_PUBLIC_CHANNEL_NAME"], maxItems: 500}
+        naive_tz: UTC
+        field_map: {text: text, timestamp: date, likes: null, reposts: forwards, views: views, author: channel, followers: subscribers}
