@@ -66,7 +66,7 @@ exchanges:
       - name: naver_finance_board
         actor_id: "hgservices/naver-stock-discussion-scraper"
         scope: ticker
-        max_items: 500
+        max_items: 300
         run_input: {stocks: ["{code}"]}
         naive_tz: UTC
         field_map: {text: text, timestamp: writtenAt, likes: likes, reposts: null, views: views, author: author, followers: null}
