@@ -1,12 +1,36 @@
 """Social posts from Apify actors. Actor IDs, inputs and field names come from config.yaml."""
 import hashlib
+import time
 
 import pandas as pd
+import requests
 
 from .util import dig, log, num, to_utc
 
 COLS = ["post_id", "exchange", "source", "ticker", "ts_utc", "text",
         "likes", "reposts", "views", "author", "author_followers"]
+
+
+API = "https://api.apify.com/v2"
+
+
+def _run_actor(actor_id, run_input, token, timeout_secs, limit, max_cost):
+    """Start an actor run via the Apify REST API, wait for it, return its dataset items."""
+    h = {"Authorization": f"Bearer {token}"}
+    r = requests.post(f"{API}/acts/{actor_id.replace('/', '~')}/runs", json=run_input, headers=h,
+                      params={"timeout": timeout_secs, "maxTotalChargeUsd": max_cost}, timeout=60)
+    r.raise_for_status()
+    run = r.json()["data"]
+    deadline = time.time() + timeout_secs + 60
+    while run["status"] in ("READY", "RUNNING") and time.time() < deadline:
+        time.sleep(5)
+        run = requests.get(f"{API}/actor-runs/{run['id']}", headers=h, timeout=60).json()["data"]
+    if run["status"] != "SUCCEEDED":
+        raise RuntimeError(f"run {run['id']} ended with status {run['status']}")
+    it = requests.get(f"{API}/datasets/{run['defaultDatasetId']}/items", headers=h,
+                      params={"format": "json", "clean": "true", "limit": limit}, timeout=120)
+    it.raise_for_status()
+    return it.json()
 
 
 def _subst(obj, mapping):
@@ -44,9 +68,6 @@ def _match(text, tickers_cfg):
 
 
 def fetch_social(ex_key, ex_cfg, token, days):
-    from apify_client import ApifyClient
-
-    client = ApifyClient(token)
     tz, tickers = ex_cfg["timezone"], ex_cfg["tickers"]
     cutoff = pd.Timestamp.now(tz="UTC") - pd.Timedelta(days=days)
     rows, stats = [], {}
@@ -62,11 +83,8 @@ def fetch_social(ex_key, ex_cfg, token, days):
                 jobs = [(None, src["run_input"])]
             for t, run_input in jobs:
                 try:
-                    run = client.actor(src["actor_id"]).call(run_input=run_input,
-                                                             timeout_secs=src.get("timeout_secs", 300))
-                    if not run:
-                        continue
-                    items = list(client.dataset(run["defaultDatasetId"]).iterate_items(limit=src.get("max_items", 300)))
+                    items = _run_actor(src["actor_id"], run_input, token, src.get("timeout_secs", 300),
+                                       src.get("max_items", 300), src.get("max_cost_usd", 1.0))
                 except Exception as e:
                     log.warning("social: %s %s run failed (%s)", name, t["ticker"] if t else "", e)
                     continue
