@@ -54,15 +54,15 @@ def _via_chart_api(t, period):
 def fetch_live(tickers, period):
     frames = []
     for t in tickers:
-        df = _via_yfinance(t, period)
+        df = _via_chart_api(t, period)   # works from GitHub runners; yfinance is rate-limited there
         if df is None:
-            df = _via_chart_api(t, period)
+            df = _via_yfinance(t, period, tries=1)
         if df is None or df.empty:
             log.warning("prices: %s skipped (all sources failed)", t)
         else:
             frames.append(df)
             log.info("prices: %s %d bars", t, len(df))
-        time.sleep(3)
+        time.sleep(1)
     return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=COLS)
 
 
