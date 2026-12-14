@@ -1,0 +1,42 @@
+name: Run pipeline
+on:
+  workflow_dispatch:
+    inputs:
+      exchange:
+        description: Exchange to run
+        type: choice
+        options: [ALL, HK, KR]
+        default: ALL
+      days:
+        description: Social window in days
+        default: "10"
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run pipeline (fails if keys are missing)
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EXCHANGE: ${{ inputs.exchange || 'ALL' }}
+          DAYS: ${{ inputs.days || '10' }}
+        run: python run.py --exchange "$EXCHANGE" --days "$DAYS" --require-live
+      - name: Commit data and reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live reports README.md
+          git diff --staged --quiet || git commit -m "Pipeline run: update data and reports"
+          git push
