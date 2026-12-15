@@ -2,10 +2,10 @@
 
 | Sample | Method | n | MAE (return, pp) | Directional accuracy (95% CI) |
 |---|---|---|---|---|
-| all test rows | naive (tomorrow = today) | 200 | 1.805 | n/a |
-| all test rows | momentum (last return) | 200 | 2.609 | 56.1% (49.1%–62.9%) |
-| all test rows | ridge/logistic, price only | 200 | 1.829 | 49.5% (42.6%–56.4%) |
-| all test rows | ridge/logistic, price + sentiment | 200 | 1.829 | 49.5% (42.6%–56.4%) |
+| all test rows | naive (tomorrow = today) | 200 | 1.807 | n/a |
+| all test rows | momentum (last return) | 200 | 2.607 | 56.1% (49.1%–62.9%) |
+| all test rows | ridge/logistic, price only | 200 | 1.830 | 49.5% (42.6%–56.4%) |
+| all test rows | ridge/logistic, price + sentiment | 200 | 1.830 | 49.5% (42.6%–56.4%) |
 
 40 test days (2026-10-16 to 2026-12-11), 200 ticker-days, 0 with social posts; share of up days 41.3%.
 
