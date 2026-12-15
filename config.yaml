@@ -19,6 +19,8 @@ levels:
   window: 20                # rolling high/low window
   crowd_agree_pct: 3.0      # crowd level "agrees" if within this % of computed level
 
+# BUDGET: every source has max_cost_usd (hard cap per actor run) and small max_items.
+# Worst case per full run = number of actor runs x max_cost_usd (HK 5 + KR 5 + 1 = 11 runs x $0.10 = $1.10).
 # Apify actors. Each source: actor_id, run_input (what the actor needs) and field_map
 # (canonical field -> key in the actor's output item). null = the actor does not provide it,
 # stored as null. Placeholders in run_input: {name} {ticker} {code} {query}.
@@ -39,17 +41,21 @@ exchanges:
       - name: eastmoney_guba
         actor_id: "silentflow/eastmoney-scraper"
         scope: ticker
-        max_items: 300
-        run_input: {stockCodes: ["{code}.HK"], maxItems: 300, postType: "post", publishedAfter: "10 days", maxComments: 0}
+        max_items: 30
+        max_cost_usd: 0.10
+        run_input: {stockCodes: ["{code}.HK"], maxItems: 30, postType: "post", publishedAfter: "10 days", maxComments: 0}
         naive_tz: Asia/Shanghai
         field_map: {text: content, timestamp: publishedAt, likes: likeCount, reposts: shareCount, views: readCount, author: authorName, followers: null}
-      - name: telegram_public_hk
-        actor_id: "hipersoft/telegram-scraper"
-        scope: channel          # scrape channels once, then match posts to tickers by aliases
-        max_items: 500
-        run_input: {channels: ["TODO_HK_PUBLIC_CHANNEL"], maxItemsPerChannel: 500}
-        naive_tz: UTC
-        field_map: {text: text, timestamp: date, likes: null, reposts: null, views: views, author: channel, followers: null}
+      # HK Telegram is switched off until a real public channel is chosen.
+      # Remove the leading # on each line below and replace TODO_HK_PUBLIC_CHANNEL to turn it on.
+      # - name: telegram_public_hk
+      #   actor_id: "hipersoft/telegram-scraper"
+      #   scope: channel
+      #   max_items: 100
+      #   max_cost_usd: 0.10
+      #   run_input: {channels: ["TODO_HK_PUBLIC_CHANNEL"], maxItemsPerChannel: 40}
+      #   naive_tz: UTC
+      #   field_map: {text: text, timestamp: date, likes: null, reposts: null, views: views, author: channel, followers: null}
   KR:
     label: Korea (KRX)
     timezone: Asia/Seoul
@@ -65,14 +71,16 @@ exchanges:
       - name: naver_finance_board
         actor_id: "hgservices/naver-stock-discussion-scraper"
         scope: ticker
-        max_items: 300
-        run_input: {stocks: ["{code}"], maxResults: 300}
+        max_items: 30
+        max_cost_usd: 0.10
+        run_input: {stocks: ["{code}"], maxResults: 30}
         naive_tz: UTC
         field_map: {text: text, timestamp: writtenAt, likes: likes, reposts: null, views: views, author: author, followers: null}
       - name: telegram_public_kr
         actor_id: "hipersoft/telegram-scraper"
         scope: channel
-        max_items: 500
-        run_input: {channels: ["TODO_KR_PUBLIC_CHANNEL"], maxItemsPerChannel: 500}
+        max_items: 100
+        max_cost_usd: 0.10
+        run_input: {channels: ["skitteam", "ihresearch", "corevalue"], maxItemsPerChannel: 40}
         naive_tz: UTC
         field_map: {text: text, timestamp: date, likes: null, reposts: null, views: views, author: channel, followers: null}
