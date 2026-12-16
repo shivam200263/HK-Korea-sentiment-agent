@@ -6,7 +6,7 @@ news:
   lookback_days: 90         # longer than social so the model has some news history
   per_ticker: 25
 sentiment:
-  model: gemini-2.0-flash   # Gemini free tier
+  model: gemini-3.1-flash-lite   # Gemini free tier
   batch_size: 20
   sleep_seconds: 4          # stay under free-tier rate limits
 model:
