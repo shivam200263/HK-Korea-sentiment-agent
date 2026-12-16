@@ -2,24 +2,24 @@
 
 | Sample | Method | n | MAE (return, pp) | Directional accuracy (95% CI) |
 |---|---|---|---|---|
-| all test rows | naive (tomorrow = today) | 200 | 1.807 | n/a |
-| all test rows | momentum (last return) | 200 | 2.607 | 56.1% (49.1%–62.9%) |
-| all test rows | ridge/logistic, price only | 200 | 1.830 | 49.5% (42.6%–56.4%) |
-| all test rows | ridge/logistic, price + sentiment | 200 | 1.830 | 49.5% (42.6%–56.4%) |
+| all test rows | naive (tomorrow = today) | 70 | 1.608 | n/a |
+| all test rows | momentum (last return) | 70 | 2.392 | 52.9% (41.2%–64.3%) |
+| all test rows | ridge/logistic, price only | 70 | 1.619 | 52.9% (41.2%–64.3%) |
+| all test rows | ridge/logistic, price + sentiment | 70 | 1.667 | 54.4% (42.7%–65.7%) |
 
-40 test days (2026-10-16 to 2026-12-11), 200 ticker-days, 0 with social posts; share of up days 41.3%.
+14 test days (2026-10-28 to 2026-12-14), 70 ticker-days, 0 with social posts; share of up days 36.8%.
 
-**Verdict:** Sentiment does NOT help: no improvement over price-only features (direction z=0.00). Rows from the same day are correlated across tickers, so the effective sample is smaller than n; social history is only a few days long.
+**Verdict:** Sentiment looks slightly better on some metrics but the gain is NOT statistically significant (direction z=0.57). Do not claim sentiment helps. Rows from the same day are correlated across tickers, so the effective sample is smaller than n; social history is only a few days long.
 
 ### KR
 
 | Sample | Method | n | MAE (return, pp) | Directional accuracy (95% CI) |
 |---|---|---|---|---|
-| all test rows | naive (tomorrow = today) | 200 | 2.983 | n/a |
-| all test rows | momentum (last return) | 200 | 4.381 | 46.7% (39.9%–53.7%) |
-| all test rows | ridge/logistic, price only | 200 | 2.987 | 56.3% (49.3%–63.0%) |
-| all test rows | ridge/logistic, price + sentiment | 200 | 2.987 | 56.3% (49.3%–63.0%) |
+| all test rows | naive (tomorrow = today) | 80 | 3.397 | n/a |
+| all test rows | momentum (last return) | 80 | 4.655 | 45.6% (35.0%–56.5%) |
+| all test rows | ridge/logistic, price only | 80 | 3.389 | 58.2% (47.2%–68.5%) |
+| all test rows | ridge/logistic, price + sentiment | 80 | 3.517 | 51.9% (41.1%–62.6%) |
 
-40 test days (2026-10-19 to 2026-12-11), 200 ticker-days, 0 with social posts; share of up days 50.3%.
+16 test days (2026-10-20 to 2026-12-14), 80 ticker-days, 0 with social posts; share of up days 41.8%.
 
-**Verdict:** Sentiment does NOT help: no improvement over price-only features (direction z=0.00). Rows from the same day are correlated across tickers, so the effective sample is smaller than n; social history is only a few days long.
+**Verdict:** Sentiment does NOT help: no improvement over price-only features (direction z=-1.69). Rows from the same day are correlated across tickers, so the effective sample is smaller than n; social history is only a few days long.
